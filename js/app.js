@@ -99,24 +99,31 @@
   }
 
   function getRoleClass(peranan) {
-    const role = String(peranan || '').toLowerCase();
+    const role = String(peranan || '').toLowerCase().trim();
+    if (role === 'guru penasihat') {
+      return 'role-ajk';
+    }
     if (
       role.includes('pengerusi') ||
-      role.includes('penasihat') ||
-      role.includes('ketua')
+      role.includes('ketua') ||
+      role.includes('komandan') ||
+      role === 'penasihat'
     ) {
       return 'role-pengerusi';
     }
     if (
       role.includes('setiausaha') ||
-      role.includes('bendahari')
+      role.includes('bendahari') ||
+      role.includes('dokumentasi')
     ) {
       return 'role-setiausaha';
     }
     if (
       role.includes('penyelaras') ||
+      role.includes('pengurus') ||
       role.includes('jurulatih') ||
-      role.includes('prasekolah')
+      role.includes('prasekolah') ||
+      role.includes('guru bantu')
     ) {
       return 'role-penyelaras';
     }
