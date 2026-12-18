@@ -4,7 +4,7 @@
     "kod": "BBA3011",
     "alamat": "45600 Bestari Jaya, Selangor",
     "sesi": "Sesi Akademik 2026",
-    "catatan": "Data diekstrak daripada Buku Pengurusan Sekolah 2026 (Bahagian A–D, m.s. 1–104). Bahagian E (Hal Ehwal Murid), Bahagian F (Kokurikulum) dan Bahagian G (Takwim & Rumusan) dalam salinan PDF asal tidak mempunyai lapisan teks — rekod unit berkaitan (UBK, SPBT, Bilik Kesihatan, Stor Sukan, PAJSK, SEGAK) dikelaskan semula dengan tepat daripada senarai sedia ada dan boleh dikemas kini terus dalam fail data/guru.json."
+    "catatan": "Data lengkap disemak & dikemas kini daripada BUKU PENGURUSAN 2026-PNG_compressed.pdf merangkumi Pentadbiran, Kurikulum, Hal Ehwal Murid (m.s. 118 & 189–198) dan Kokurikulum (m.s. 146 & 189–198)."
   },
   "tugasanUmum": [
     {
@@ -60,7 +60,9 @@
         { "kategori": "Kurikulum", "unit": "ICT", "peranan": "Penasihat" },
         { "kategori": "Kurikulum", "unit": "Pemulihan Khas", "peranan": "Penasihat" },
         { "kategori": "Kurikulum", "unit": "Prasekolah", "peranan": "Penasihat" },
-        { "kategori": "Kurikulum", "unit": "KBAT / i-THINK & PAK21", "peranan": "Penasihat" }
+        { "kategori": "Kurikulum", "unit": "KBAT / i-THINK & PAK21", "peranan": "Penasihat" },
+        { "kategori": "HEM", "unit": "JK Tertinggi Hal Ehwal Murid", "peranan": "Pengerusi" },
+        { "kategori": "Kokurikulum", "unit": "JK Induk Unit Kokurikulum", "peranan": "Penasihat" }
       ],
       "catatan": "Mengetuai pentadbiran & pengurusan sekolah. Pencerap PdPc & penyemak RPH bagi Ruzaidi, Kasmizan, Mahfuzah, Zaiton Fatimah, Iskandar, Nor Anizah, Shamsudin, Mohammad Helmi, Rafidah, Mohd Azman & Mohd Yusof. Penyelia semakan buku latihan murid (Semakan 1 & 2) serta PP1/PP2 PBPPP. Mengajar Sejarah (Tahun 5)."
     },
@@ -96,7 +98,9 @@
         { "kategori": "Kurikulum", "unit": "ICT", "peranan": "Pengerusi" },
         { "kategori": "Kurikulum", "unit": "Pemulihan Khas", "peranan": "Pengerusi" },
         { "kategori": "Kurikulum", "unit": "Prasekolah", "peranan": "Pengerusi" },
-        { "kategori": "Kurikulum", "unit": "KBAT / i-THINK & PAK21", "peranan": "Pengerusi" }
+        { "kategori": "Kurikulum", "unit": "KBAT / i-THINK & PAK21", "peranan": "Pengerusi" },
+        { "kategori": "HEM", "unit": "JK Tertinggi Hal Ehwal Murid", "peranan": "Naib Pengerusi 1" },
+        { "kategori": "Kokurikulum", "unit": "JK Induk Unit Kokurikulum", "peranan": "Naib Pengerusi 1" }
       ],
       "catatan": "Pencerap PdPc & penyemak RPH bagi Ellia Hernani, Hartini, Siti Musliha, Aida Nafisa, Shafura, Muhd Farid Asyraf, Norehan, Rosnah Abdullah, Lylia Shazwani, Rosnah Seman, Suzie & Junaiddah. Penyelia semakan buku latihan murid (April–Jun & Ogos–November) serta PP1 PBPPP. Mengajar Pendidikan Islam (Tahun 3)."
     },
@@ -110,8 +114,9 @@
       "tugasan": [
         { "kategori": "Pentadbiran", "unit": "JK Induk Pengurusan Sekolah", "peranan": "Setiausaha" },
         { "kategori": "Pentadbiran", "unit": "Jawatankuasa Pengurusan Sekolah", "peranan": "Naib Pengerusi 1" },
-        { "kategori": "HEM", "unit": "Pengurusan Hal Ehwal Murid (PK HEM)", "peranan": "Penyelaras" },
-        { "kategori": "Kurikulum", "unit": "Kurikulum", "peranan": "Naib Pengerusi 1" }
+        { "kategori": "Kurikulum", "unit": "Kurikulum", "peranan": "Naib Pengerusi 1" },
+        { "kategori": "HEM", "unit": "JK Tertinggi Hal Ehwal Murid", "peranan": "Timbalan Pengerusi" },
+        { "kategori": "Kokurikulum", "unit": "JK Induk Unit Kokurikulum", "peranan": "Naib Pengerusi 2" }
       ],
       "catatan": "Pencerap PdPc & penyemak RPH bagi Norsyahidawati, Shangarry, Ahmad Fikri, Norashikin, Najihah, Siti Narimah, Muhammad Azhan, Noryana & Ruaslina. Penyelia semakan buku latihan murid serta PP1 PBPPP. Mengajar Pendidikan Jasmani & Kesihatan (Tahun 2)."
     },
@@ -124,8 +129,9 @@
       "kelas": "",
       "tugasan": [
         { "kategori": "Pentadbiran", "unit": "Jawatankuasa Pengurusan Sekolah", "peranan": "Naib Pengerusi 2" },
-        { "kategori": "Kokurikulum", "unit": "Pengurusan Kokurikulum (PK Kokurikulum)", "peranan": "Penyelaras" },
-        { "kategori": "Kurikulum", "unit": "Kurikulum", "peranan": "Naib Pengerusi 2" }
+        { "kategori": "Kurikulum", "unit": "Kurikulum", "peranan": "Naib Pengerusi 2" },
+        { "kategori": "HEM", "unit": "JK Tertinggi Hal Ehwal Murid", "peranan": "Naib Pengerusi 2" },
+        { "kategori": "Kokurikulum", "unit": "JK Induk Unit Kokurikulum", "peranan": "Pengerusi" }
       ],
       "catatan": "Pencerap PdPc & penyemak RPH bagi Zahara, Hashida, Arnimi, Junaidah, Norulaini, Wan Mohd Ikram, Nor Azira, Ros Idawati, Rinairyani & Sharifah Aini. Penyelia semakan buku latihan murid serta PP1 PBPPP. Mengajar Pendidikan Jasmani & Kesihatan (Tahun 4)."
     },
@@ -139,7 +145,21 @@
       "tugasan": [
         { "kategori": "Pentadbiran", "unit": "Pengurusan Aduan & Maklum Balas Pelanggan (Tugas-Tugas Khas)", "peranan": "AJK" },
         { "kategori": "Kurikulum", "unit": "j-QAF (Kurikulum & SPPB)", "peranan": "Penyelaras" },
-        { "kategori": "Kurikulum", "unit": "Panitia Pendidikan Islam (Tahun 5)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "MMI", "peranan": "Setiausaha" },
+        { "kategori": "Kurikulum", "unit": "Panitia Pendidikan Islam (Tahun 5)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "PPDa", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Kantin", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Bencana Alam", "peranan": "Penyelaras" },
+        { "kategori": "Kokurikulum", "unit": "TKRS", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Kelab KCJ", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Sepak Takraw", "peranan": "Ketua Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Teknikal Padang", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Merah", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "Sepak Takraw", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Koakademik Pend. Islam / MTQ", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Perkhemahan TKRS", "peranan": "Dokumentasi" },
+        { "kategori": "Kokurikulum", "unit": "Kawad Kaki", "peranan": "Pengurus" },
+        { "kategori": "Kokurikulum", "unit": "Alatan Perkhemahan Perdana", "peranan": "AJK" }
       ],
       "catatan": ""
     },
@@ -152,12 +172,22 @@
       "kelas": "Guru Kelas 1 UKM",
       "tugasan": [
         { "kategori": "Pentadbiran", "unit": "Kelab Guru & Staf (BAKSI)", "peranan": "Bendahari" },
-        { "kategori": "Pentadbiran", "unit": "Unit Bilik RBT", "peranan": "Setiausaha" },
+        { "kategori": "Pentadbiran", "unit": "Unit Bilik Khas: Bilik RBT", "peranan": "Penyelaras" },
         { "kategori": "Kurikulum", "unit": "Panitia Reka Bentuk & Teknologi (RBT)", "peranan": "Ketua Panitia" },
         { "kategori": "Kurikulum", "unit": "Program Intervensi Tahun 1", "peranan": "Penyelaras" },
         { "kategori": "Kurikulum", "unit": "IK (SPPB)", "peranan": "Penyelaras" },
+        { "kategori": "Kurikulum", "unit": "Kurikulum Persekolahan 2027 (KP 2027)", "peranan": "AJK" },
         { "kategori": "Kurikulum", "unit": "Panitia Sains (Tahun 1)", "peranan": "AJK" },
-        { "kategori": "Kurikulum", "unit": "Panitia RBT (Tahun 4)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "Panitia RBT (Tahun 4)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "PSS", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "SPBT", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "Pengakap", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Kelab Reka Cipta / Inovasi / STEM", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "Catur", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Hijau", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "Catur", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Koakademik RBT", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Perkhemahan Pengakap", "peranan": "Dokumentasi" }
       ],
       "catatan": ""
     },
@@ -169,9 +199,18 @@
       "kumpulan": "Guru",
       "kelas": "Guru Damping 4 USM",
       "tugasan": [
-        { "kategori": "Pentadbiran", "unit": "Unit Bilik Pemulihan", "peranan": "Penolong Setiausaha" },
+        { "kategori": "Pentadbiran", "unit": "Unit Bilik Khas: Bilik Pemulihan", "peranan": "Penolong Penyelaras" },
         { "kategori": "Kurikulum", "unit": "Prasekolah", "peranan": "Guru Prasekolah" },
-        { "kategori": "Kurikulum", "unit": "JK Prasekolah", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "JK Prasekolah", "peranan": "AJK" },
+        { "kategori": "Kurikulum", "unit": "j-QAF", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "PPDa", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Bencana Alam", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "BSMM", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Persatuan Agama", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Bola Sepak", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Biru", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "Bola Sepak", "peranan": "Dokumentasi" },
+        { "kategori": "Kokurikulum", "unit": "Koakademik Pend. Islam / MTQ", "peranan": "Jurulatih" }
       ],
       "catatan": "Guru Prasekolah."
     },
@@ -184,11 +223,25 @@
       "kelas": "Guru Kelas 5 USM",
       "tugasan": [
         { "kategori": "Pentadbiran", "unit": "ICT / Pendigitalan Sekolah", "peranan": "Jurulatih" },
+        { "kategori": "Pentadbiran", "unit": "Unit Bilik Khas: Stor Sukan", "peranan": "Penyelaras" },
         { "kategori": "Kurikulum", "unit": "Panitia Matematik", "peranan": "Ketua Panitia" },
         { "kategori": "Kurikulum", "unit": "Panitia PJPK", "peranan": "Setiausaha" },
         { "kategori": "Kurikulum", "unit": "Tahun 5", "peranan": "Penolong Penyelaras" },
+        { "kategori": "Kurikulum", "unit": "Studio TVPSS", "peranan": "AJK" },
         { "kategori": "Kurikulum", "unit": "Panitia Matematik (Tahun 5 & 6)", "peranan": "AJK" },
-        { "kategori": "Kurikulum", "unit": "Panitia PJPK (Tahun 6)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "Panitia PJPK (Tahun 6)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Lawatan", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Kebajikan", "peranan": "Penyelaras" },
+        { "kategori": "Kokurikulum", "unit": "Unit Beruniform", "peranan": "Penyelaras" },
+        { "kategori": "Kokurikulum", "unit": "Pengakap", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Kelab Reka Cipta / Inovasi / STEM", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Bola Jaring", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Hijau", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Bola Jaring", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Penilaian & Penganugerahan Kokurikulum", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "Koakademik STEM / Saintis Muda", "peranan": "Pengurus" },
+        { "kategori": "Kokurikulum", "unit": "Tugas Khas Perkhemahan Pengakap", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "Perkhemahan Perdana", "peranan": "Penyelaras" }
       ],
       "catatan": ""
     },
@@ -201,11 +254,26 @@
       "kelas": "Guru Damping 3 USM",
       "tugasan": [
         { "kategori": "Pentadbiran", "unit": "Majlis Rasmi & Protokol", "peranan": "Setiausaha" },
-        { "kategori": "Pentadbiran", "unit": "Unit Bilik Pemulihan", "peranan": "Setiausaha" },
+        { "kategori": "Pentadbiran", "unit": "Unit Bilik Khas: Bilik Pemulihan", "peranan": "Penyelaras" },
         { "kategori": "Pentadbiran", "unit": "ICT / Pendigitalan Sekolah", "peranan": "Jurulatih" },
         { "kategori": "Kurikulum", "unit": "Pemulihan Khas (Kurikulum & SPPB)", "peranan": "Penyelaras" },
         { "kategori": "Kurikulum", "unit": "Program Pemulihan Khas", "peranan": "Setiausaha" },
-        { "kategori": "Kurikulum", "unit": "Panitia Bahasa Melayu (Pemulihan Khas)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "Studio TVPSS", "peranan": "Penyelaras" },
+        { "kategori": "Kurikulum", "unit": "Panitia Bahasa Melayu (Pemulihan Khas)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Bantuan", "peranan": "Setiausaha" },
+        { "kategori": "HEM", "unit": "3K", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "Data Kokurikulum", "peranan": "Penyelaras" },
+        { "kategori": "Kokurikulum", "unit": "Pengakap", "peranan": "Ketua Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Kelab Kesenian Muzik", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Bola Jaring", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Merah", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Bola Jaring", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Penilaian & Penganugerahan Kokurikulum", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "Data Penilaian Unit Kokurikulum", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "Koakademik Bicara Berirama", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Koakademik Syair", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Karnival Kesenian / Kebudayaan", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Perkhemahan Pengakap", "peranan": "Pengurus" }
       ],
       "catatan": ""
     },
@@ -222,9 +290,23 @@
         { "kategori": "Pentadbiran", "unit": "PSO", "peranan": "AJK" },
         { "kategori": "Pentadbiran", "unit": "Buku Pengurusan & Pentadbiran Sekolah", "peranan": "AJK" },
         { "kategori": "Kurikulum", "unit": "KT PLC", "peranan": "Penyelaras" },
-        { "kategori": "Kokurikulum", "unit": "PAJSK (SPPB)", "peranan": "Penyelaras" },
         { "kategori": "Kurikulum", "unit": "Panitia Matematik (Tahun 1 & 2)", "peranan": "AJK" },
-        { "kategori": "Kurikulum", "unit": "Panitia Sains (Tahun 2)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "Panitia Sains (Tahun 2)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "PPDa", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "PSS", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Kokurikulum", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "PAJSK (SPPB)", "peranan": "Penyelaras" },
+        { "kategori": "Kokurikulum", "unit": "Pandu Puteri Tunas", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Kelab Kesenian Muzik", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Bola Tampar", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Hijau", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Merentas Desa", "peranan": "Pengurus" },
+        { "kategori": "Kokurikulum", "unit": "Penilaian & Penganugerahan Kokurikulum", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "Data Penilaian Unit Kokurikulum", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "Karnival Kesenian / Kebudayaan", "peranan": "Pembantu Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Koakademik STEM / Saintis Muda", "peranan": "Dokumentasi" },
+        { "kategori": "Kokurikulum", "unit": "Perkhemahan Perdana", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Perhimpunan Unit Beruniform", "peranan": "Penyelaras" }
       ],
       "catatan": ""
     },
@@ -239,10 +321,19 @@
         { "kategori": "Pentadbiran", "unit": "SK@S & Data", "peranan": "AJK" },
         { "kategori": "Pentadbiran", "unit": "PSO", "peranan": "AJK" },
         { "kategori": "Pentadbiran", "unit": "Buku Pengurusan & Pentadbiran Sekolah", "peranan": "AJK" },
-        { "kategori": "Pentadbiran", "unit": "Unit Bilik RBT", "peranan": "Penolong Setiausaha" },
+        { "kategori": "Pentadbiran", "unit": "Unit Bilik Khas: Bilik RBT", "peranan": "Penolong Penyelaras" },
         { "kategori": "Kurikulum", "unit": "Panitia RBT", "peranan": "Setiausaha" },
         { "kategori": "Kurikulum", "unit": "Panitia Bahasa Melayu (Tahun 1)", "peranan": "AJK" },
-        { "kategori": "Kurikulum", "unit": "Panitia RBT (Tahun 6)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "Panitia RBT (Tahun 6)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "JK Tertinggi Hal Ehwal Murid", "peranan": "Setiausaha" },
+        { "kategori": "HEM", "unit": "Pendaftaran / Rekod", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Pengakap", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Sains Pertanian", "peranan": "Ketua Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Badminton", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Teknikal Padang", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Kuning", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Badminton", "peranan": "Pengurus" },
+        { "kategori": "Kokurikulum", "unit": "Karnival RBT", "peranan": "Jurulatih" }
       ],
       "catatan": ""
     },
@@ -255,11 +346,20 @@
       "kelas": "Guru Damping 4 UM",
       "tugasan": [
         { "kategori": "Pentadbiran", "unit": "Kelab Guru & Staf (BAKSI)", "peranan": "Setiausaha" },
-        { "kategori": "Pentadbiran", "unit": "Unit Bilik Guru", "peranan": "Setiausaha" },
+        { "kategori": "Pentadbiran", "unit": "Unit Bilik Khas: Bilik Guru", "peranan": "Penyelaras" },
         { "kategori": "Pentadbiran", "unit": "Mesyuarat Guru & Staf", "peranan": "AJK" },
         { "kategori": "Pentadbiran", "unit": "Majlis Rasmi & Protokol", "peranan": "AJK" },
         { "kategori": "Kurikulum", "unit": "Panitia Bahasa Melayu", "peranan": "Setiausaha" },
-        { "kategori": "Kurikulum", "unit": "Panitia Bahasa Melayu (Tahun 4)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "Panitia Bahasa Melayu (Tahun 4)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Bantuan", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Pengawas", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Pandu Puteri Tunas", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Persatuan Bahasa Melayu", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Bola Tampar", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Hijau", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Catur / Beyblade", "peranan": "Dokumentasi" },
+        { "kategori": "Kokurikulum", "unit": "Bicara Berirama", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Program Pandu Puteri Tunas", "peranan": "Setiausaha" }
       ],
       "catatan": ""
     },
@@ -272,7 +372,19 @@
       "kelas": "Guru Kelas 1 USM",
       "tugasan": [
         { "kategori": "Pentadbiran", "unit": "PIBG (Guru) — Pemeriksa Kira-Kira", "peranan": "AJK" },
-        { "kategori": "Kurikulum", "unit": "Panitia Pendidikan Seni Visual/Muzik (Tahun 1 & 3)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "MBMMBI", "peranan": "Setiausaha" },
+        { "kategori": "Kurikulum", "unit": "Panitia Pendidikan Seni Visual/Muzik (Tahun 1 & 3)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Kebajikan", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "BKAP", "peranan": "Penyelaras" },
+        { "kategori": "Kokurikulum", "unit": "Kelab & Persatuan", "peranan": "Penyelaras" },
+        { "kategori": "Kokurikulum", "unit": "PPIM", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Kelab Doktor Muda", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Bola Jaring", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Merah", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Bola Jaring", "peranan": "Dokumentasi" },
+        { "kategori": "Kokurikulum", "unit": "Penilaian & Penganugerahan Kokurikulum", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "Koakademik Seni Visual", "peranan": "Penyelaras" },
+        { "kategori": "Kokurikulum", "unit": "Doodle Art / Poster", "peranan": "Jurulatih" }
       ],
       "catatan": "Pemeriksa Kira-Kira PIBG (Guru)."
     },
@@ -288,8 +400,18 @@
         { "kategori": "Kurikulum", "unit": "PBD (Kurikulum & SPPB)", "peranan": "Penyelaras" },
         { "kategori": "Kurikulum", "unit": "Program PKL", "peranan": "Setiausaha" },
         { "kategori": "Kurikulum", "unit": "Panitia Matematik", "peranan": "Setiausaha" },
+        { "kategori": "Kurikulum", "unit": "Kurikulum Persekolahan 2027 (KP 2027)", "peranan": "Naib Setiausaha" },
         { "kategori": "Kurikulum", "unit": "Panitia Matematik (Tahun 4)", "peranan": "AJK" },
-        { "kategori": "Kurikulum", "unit": "Panitia PJPK (Tahun 5)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "Panitia PJPK (Tahun 5)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Data", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "PPDa", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "BSMM", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Kelab Reka Cipta / Inovasi / STEM", "peranan": "Ketua Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Olahraga", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Kuning", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Olahraga", "peranan": "Pengurus" },
+        { "kategori": "Kokurikulum", "unit": "Saintis Muda", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Perkhemahan BSMM", "peranan": "Dokumentasi" }
       ],
       "catatan": "Mengajar Bahasa Inggeris."
     },
@@ -305,7 +427,18 @@
         { "kategori": "Pentadbiran", "unit": "Penyelenggaraan Bangunan & Infrastruktur (Aduan/Maklum Balas)", "peranan": "Penyelaras" },
         { "kategori": "Pentadbiran", "unit": "PIBKS", "peranan": "Setiausaha" },
         { "kategori": "Pentadbiran", "unit": "SPSK", "peranan": "AJK" },
-        { "kategori": "Kurikulum", "unit": "Panitia Pendidikan Islam (Tahun 6)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "j-QAF", "peranan": "Setiausaha" },
+        { "kategori": "Kurikulum", "unit": "Panitia Pendidikan Islam (Tahun 6)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Kedai Buku", "peranan": "Setiausaha" },
+        { "kategori": "HEM", "unit": "Program Khas", "peranan": "Penyelaras" },
+        { "kategori": "Kokurikulum", "unit": "BSMM", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Kelab KCJ", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Bola Sepak", "peranan": "Ketua Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Biru", "peranan": "Ketua Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Bola Sepak", "peranan": "Pengurus" },
+        { "kategori": "Kokurikulum", "unit": "Koakademik Pend. Islam / MTQ", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Keselamatan / Pengangkutan Perkhemahan BSMM", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "Siaraya / PA Sistem Perkhemahan Perdana", "peranan": "AJK" }
       ],
       "catatan": ""
     },
@@ -319,11 +452,22 @@
       "tugasan": [
         { "kategori": "Pentadbiran", "unit": "Pengurusan Teknikal (Aduan/Maklum Balas Pelanggan)", "peranan": "Penyelaras" },
         { "kategori": "Pentadbiran", "unit": "PIBG (Guru)", "peranan": "AJK" },
-        { "kategori": "Pentadbiran", "unit": "Unit Bilik Guru", "peranan": "Penolong Setiausaha" },
+        { "kategori": "Pentadbiran", "unit": "Unit Bilik Khas: Bilik Guru", "peranan": "Penolong Penyelaras" },
         { "kategori": "Kurikulum", "unit": "Panitia Sejarah", "peranan": "Ketua Panitia" },
         { "kategori": "Kurikulum", "unit": "Tahun 3", "peranan": "Penolong Penyelaras" },
+        { "kategori": "Kurikulum", "unit": "Kurikulum Persekolahan 2027 (KP 2027)", "peranan": "AJK" },
         { "kategori": "Kurikulum", "unit": "Panitia Bahasa Melayu (Tahun 3)", "peranan": "AJK" },
-        { "kategori": "Kurikulum", "unit": "Panitia Sejarah (Tahun 6)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "Panitia Sejarah (Tahun 6)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Disiplin", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "PSS", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "AEDES", "peranan": "Penyelaras" },
+        { "kategori": "Kokurikulum", "unit": "BSMM", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Persatuan Bahasa Melayu", "peranan": "Ketua Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Bola Sepak", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Teknikal Padang", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Hijau", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Bola Sepak", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Keselamatan Perkhemahan Perdana", "peranan": "AJK" }
       ],
       "catatan": ""
     },
@@ -338,7 +482,17 @@
         { "kategori": "Pentadbiran", "unit": "Guru Data", "peranan": "Penyelaras" },
         { "kategori": "Pentadbiran", "unit": "JK SK@S & Data", "peranan": "Setiausaha" },
         { "kategori": "Kurikulum", "unit": "Jadual Waktu & SK@S", "peranan": "Penyelaras" },
-        { "kategori": "Kurikulum", "unit": "JK Jadual Waktu & Guru Ganti", "peranan": "Setiausaha" }
+        { "kategori": "Kurikulum", "unit": "JK Jadual Waktu & Guru Ganti", "peranan": "Setiausaha" },
+        { "kategori": "HEM", "unit": "Bantuan", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Data HEM", "peranan": "Penyelaras" },
+        { "kategori": "Kokurikulum", "unit": "Pengakap", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Kelab Komputer / ICT", "peranan": "Ketua Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Bola Sepak", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "JK Teknikal Padang", "peranan": "Ketua" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Biru", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Bola Sepak", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Koakademik Pend. Islam / MTQ", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Kerohanian Perkhemahan Perdana", "peranan": "AJK" }
       ],
       "catatan": "Mengajar Pendidikan Islam."
     },
@@ -350,10 +504,21 @@
       "kumpulan": "Guru",
       "kelas": "Guru Damping 6 UKM",
       "tugasan": [
-        { "kategori": "Pentadbiran", "unit": "Unit Bilik Muzik", "peranan": "Setiausaha" },
+        { "kategori": "Pentadbiran", "unit": "Unit Bilik Khas: Bilik Muzik", "peranan": "Penyelaras" },
         { "kategori": "Pentadbiran", "unit": "PIBG (Guru)", "peranan": "AJK" },
         { "kategori": "Pentadbiran", "unit": "Kelab Guru & Staf (BAKSI)", "peranan": "AJK" },
-        { "kategori": "Kurikulum", "unit": "Panitia Pendidikan Seni Visual/Muzik", "peranan": "Setiausaha" }
+        { "kategori": "Kurikulum", "unit": "Panitia Pendidikan Seni Visual/Muzik", "peranan": "Setiausaha" },
+        { "kategori": "HEM", "unit": "Unit Bimbingan & Kaunseling (UBK)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Keselamatan", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "RMT", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Kedai Buku", "peranan": "Penyelaras" },
+        { "kategori": "Kokurikulum", "unit": "Pengakap", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Kelab Kesenian Muzik", "peranan": "Ketua Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Olahraga", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Merah", "peranan": "Ketua Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Olahraga", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Karnival Kesenian & Kebudayaan", "peranan": "Pengurus" },
+        { "kategori": "Kokurikulum", "unit": "Perkhemahan Perdana", "peranan": "Pen. Kem Komandan" }
       ],
       "catatan": "Mengajar Pendidikan Muzik."
     },
@@ -370,7 +535,17 @@
         { "kategori": "Pentadbiran", "unit": "ICT / Pendigitalan Sekolah", "peranan": "Jurulatih" },
         { "kategori": "Kurikulum", "unit": "MBMMBI", "peranan": "Penyelaras" },
         { "kategori": "Kurikulum", "unit": "JK KBAT / i-THINK & PAK21", "peranan": "Setiausaha" },
-        { "kategori": "Kurikulum", "unit": "Panitia Bahasa Inggeris (Tahun 2)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "Panitia Bahasa Inggeris (Tahun 2)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Guru Penyayang", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Disiplin", "peranan": "Penyelaras" },
+        { "kategori": "Kokurikulum", "unit": "TKRS", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Persatuan Bahasa Inggeris", "peranan": "Ketua Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Bola Tampar", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Hijau", "peranan": "Ketua Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Sepak Takraw", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Scrabble", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Essay / Poetry Writing", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Kawad Kaki", "peranan": "Jurulatih" }
       ],
       "catatan": ""
     },
@@ -384,8 +559,18 @@
       "tugasan": [
         { "kategori": "Pentadbiran", "unit": "SK@S & Data", "peranan": "Penyelaras" },
         { "kategori": "Pentadbiran", "unit": "SPSK", "peranan": "Penyelaras" },
-        { "kategori": "HEM", "unit": "Unit Bilik Kesihatan", "peranan": "Penolong Setiausaha" },
-        { "kategori": "Kurikulum", "unit": "Panitia Pendidikan Islam (Tahun 2)", "peranan": "AJK" }
+        { "kategori": "Pentadbiran", "unit": "Unit Bilik Khas: Bilik Kesihatan", "peranan": "Penolong Penyelaras" },
+        { "kategori": "Kurikulum", "unit": "j-QAF", "peranan": "Setiausaha" },
+        { "kategori": "Kurikulum", "unit": "Panitia Pendidikan Islam (Tahun 2)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Keselamatan", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Bantuan", "peranan": "Penyelaras" },
+        { "kategori": "Kokurikulum", "unit": "BSMM", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Kelab Doktor Muda", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Bola Tampar", "peranan": "Ketua Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Merah", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Merentas Desa", "peranan": "Dokumentasi" },
+        { "kategori": "Kokurikulum", "unit": "Koakademik Pend. Islam / MTQ", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Perkhemahan BSMM", "peranan": "Dokumentasi" }
       ],
       "catatan": ""
     },
@@ -399,7 +584,15 @@
       "tugasan": [
         { "kategori": "Kurikulum", "unit": "Peperiksaan Dalaman / Peperiksaan (SPPB)", "peranan": "Setiausaha" },
         { "kategori": "Kurikulum", "unit": "KBAT / i-THINK & PAK21", "peranan": "Penyelaras" },
-        { "kategori": "Kurikulum", "unit": "Panitia Pendidikan Islam (Tahun 4)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "Panitia Pendidikan Islam (Tahun 4)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "RMT", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "PPDa", "peranan": "Penyelaras" },
+        { "kategori": "Kokurikulum", "unit": "PPIM", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Kelab Agama", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Sepak Takraw", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Merah", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Silat Gayung", "peranan": "Pengurus" },
+        { "kategori": "Kokurikulum", "unit": "Koakademik Pend. Islam / MTQ", "peranan": "Jurulatih" }
       ],
       "catatan": ""
     },
@@ -412,13 +605,23 @@
       "kelas": "Guru Kelas 3 USM",
       "tugasan": [
         { "kategori": "Pentadbiran", "unit": "Juru Audit Dalam Kewangan", "peranan": "AJK" },
+        { "kategori": "Pentadbiran", "unit": "Pegawai Pemeriksa Aset", "peranan": "AJK" },
         { "kategori": "Pentadbiran", "unit": "Mesyuarat Guru & Staf", "peranan": "Setiausaha" },
-        { "kategori": "Pentadbiran", "unit": "Unit Makmal Sains", "peranan": "Penolong Setiausaha" },
+        { "kategori": "Pentadbiran", "unit": "Unit Bilik Khas: Makmal Sains", "peranan": "Penolong Penyelaras" },
         { "kategori": "Kurikulum", "unit": "Panitia Sains", "peranan": "Setiausaha" },
         { "kategori": "Kurikulum", "unit": "Program PLaN (Kurikulum & SPPB)", "peranan": "Penyelaras" },
-        { "kategori": "Kurikulum", "unit": "Tahun 3", "peranan": "Ketua" },
+        { "kategori": "Kurikulum", "unit": "Tahun 3", "peranan": "Penyelaras" },
         { "kategori": "Kurikulum", "unit": "Panitia Sains (Tahun 3 & 4)", "peranan": "AJK" },
-        { "kategori": "Kurikulum", "unit": "Panitia Matematik (Tahun 3)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "Panitia Matematik (Tahun 3)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Kebajikan", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "TKRS", "peranan": "Ketua Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Kelab Reka Cipta / Inovasi / STEM", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Olahraga", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Kuning", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Olahraga", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Saintis Muda", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Kursus Kenaikan Pangkat TKRS", "peranan": "Pengurus" },
+        { "kategori": "Kokurikulum", "unit": "Aktiviti Fizikal Perkhemahan Perdana", "peranan": "AJK" }
       ],
       "catatan": ""
     },
@@ -432,12 +635,19 @@
       "tugasan": [
         { "kategori": "Pentadbiran", "unit": "Pegawai Pemeriksa Aset", "peranan": "AJK" },
         { "kategori": "Pentadbiran", "unit": "Sambutan Kemerdekaan", "peranan": "Penyelaras" },
-        { "kategori": "Pentadbiran", "unit": "Unit Bilik Mesyuarat", "peranan": "Penolong Setiausaha" },
+        { "kategori": "Pentadbiran", "unit": "Unit Bilik Khas: Bilik Mesyuarat", "peranan": "Penolong Penyelaras" },
         { "kategori": "Kurikulum", "unit": "Program NILAM & Gerakan Tabiat Membaca", "peranan": "Penyelaras" },
         { "kategori": "Kurikulum", "unit": "Panitia Sejarah", "peranan": "Setiausaha" },
         { "kategori": "Kurikulum", "unit": "Panitia Bahasa Melayu (Tahun 2)", "peranan": "AJK" },
         { "kategori": "Kurikulum", "unit": "Panitia Sejarah (Tahun 4)", "peranan": "AJK" },
-        { "kategori": "Kurikulum", "unit": "Panitia Seni Visual/Muzik (Tahun 2)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "Panitia Seni Visual/Muzik (Tahun 2)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "PSS", "peranan": "Penyelaras" },
+        { "kategori": "Kokurikulum", "unit": "Pandu Puteri Tunas", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Persatuan Bahasa Melayu", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Memanah", "peranan": "Ketua Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Biru", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Merentas Desa", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Sanggar Bahasa", "peranan": "Jurulatih" }
       ],
       "catatan": ""
     },
@@ -452,7 +662,21 @@
         { "kategori": "Pentadbiran", "unit": "Mesyuarat Guru & Staf", "peranan": "AJK" },
         { "kategori": "Kurikulum", "unit": "Panitia Bahasa Melayu", "peranan": "Ketua Panitia" },
         { "kategori": "Kurikulum", "unit": "Tahun 6", "peranan": "Ketua" },
-        { "kategori": "Kurikulum", "unit": "Panitia Bahasa Melayu (Tahun 6)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "Kurikulum Persekolahan 2027 (KP 2027)", "peranan": "AJK" },
+        { "kategori": "Kurikulum", "unit": "Studio TVPSS", "peranan": "AJK" },
+        { "kategori": "Kurikulum", "unit": "Panitia Bahasa Melayu (Tahun 6)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Unit Bimbingan & Kaunseling (UBK)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Kantin", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Lawatan", "peranan": "Penyelaras" },
+        { "kategori": "Kokurikulum", "unit": "Pandu Puteri Tunas", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Kelab Kesenian Muzik", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Bola Jaring", "peranan": "Ketua Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Hijau", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Bola Jaring", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Bicara Berirama", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Pidato / Bercerita", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Karnival Kesenian & Kebudayaan", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Perkhemahan Perdana", "peranan": "Ketua Fasilitator" }
       ],
       "catatan": ""
     },
@@ -466,9 +690,19 @@
       "tugasan": [
         { "kategori": "Pentadbiran", "unit": "ICT / Pendigitalan Sekolah", "peranan": "Jurulatih" },
         { "kategori": "Pentadbiran", "unit": "Kelab Guru & Staf (BAKSI)", "peranan": "AJK" },
-        { "kategori": "Kurikulum", "unit": "Prasekolah / Pentaksiran Prasekolah (SPPB)", "peranan": "Penyelaras" },
+        { "kategori": "Kurikulum", "unit": "Prasekolah / Pentaksiran Prasekolah (SPPB)", "peranan": "Ketua" },
         { "kategori": "Kurikulum", "unit": "JK Prasekolah", "peranan": "Setiausaha" },
-        { "kategori": "Kurikulum", "unit": "Panitia Bahasa Melayu (Prasekolah)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "TVPSS", "peranan": "AJK" },
+        { "kategori": "Kurikulum", "unit": "Kurikulum Persekolahan 2027 (KP 2027)", "peranan": "AJK" },
+        { "kategori": "Kurikulum", "unit": "Panitia Bahasa Melayu (Prasekolah)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "3K", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Pandu Puteri Tunas", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Kelab Kesenian Muzik", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Memanah", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Biru", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Merentas Desa", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Karnival Kesenian & Kebudayaan", "peranan": "Dokumentasi" },
+        { "kategori": "Kokurikulum", "unit": "Program Pandu Puteri Tunas", "peranan": "Dokumentasi" }
       ],
       "catatan": ""
     },
@@ -483,7 +717,16 @@
         { "kategori": "Pentadbiran", "unit": "ICT / Pendigitalan Sekolah", "peranan": "Penyelaras" },
         { "kategori": "Kurikulum", "unit": "Panitia Bahasa Arab", "peranan": "Ketua Panitia" },
         { "kategori": "Kurikulum", "unit": "Tahun 6", "peranan": "Penyelaras" },
-        { "kategori": "Kurikulum", "unit": "Panitia Bahasa Arab (Tahun 5 & 6)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "Kurikulum Persekolahan 2027 (KP 2027)", "peranan": "AJK" },
+        { "kategori": "Kurikulum", "unit": "Panitia Bahasa Arab (Tahun 5 & 6)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Disiplin", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "PPIM", "peranan": "Ketua Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Kelab Komputer / ICT", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Memanah", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Hijau", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Seni Silat Gayung", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Koakademik Pend. Islam / MTQ", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Program PPIM", "peranan": "Pengurus" }
       ],
       "catatan": ""
     },
@@ -498,7 +741,18 @@
         { "kategori": "Pentadbiran", "unit": "Majlis Rasmi & Protokol", "peranan": "Penyelaras" },
         { "kategori": "Pentadbiran", "unit": "Kelab Guru & Staf (BAKSI)", "peranan": "AJK" },
         { "kategori": "Kurikulum", "unit": "Panitia Bahasa Inggeris", "peranan": "Setiausaha" },
-        { "kategori": "Kurikulum", "unit": "Panitia Bahasa Inggeris (Tahun 3)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "HIP", "peranan": "Setiausaha" },
+        { "kategori": "Kurikulum", "unit": "Panitia Bahasa Inggeris (Tahun 3)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "RMT", "peranan": "Setiausaha" },
+        { "kategori": "HEM", "unit": "Buku Kawalan Kelas", "peranan": "Penyelaras" },
+        { "kategori": "Kokurikulum", "unit": "Pandu Puteri Tunas", "peranan": "Ketua Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Persatuan Bahasa Inggeris", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Bola Tampar", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Merah", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Seni Silat Gayung", "peranan": "Dokumentasi" },
+        { "kategori": "Kokurikulum", "unit": "Choral Speaking", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Program Pandu Puteri Tunas", "peranan": "Pengurus" },
+        { "kategori": "Kokurikulum", "unit": "Perkhemahan Perdana", "peranan": "AJK" }
       ],
       "catatan": ""
     },
@@ -510,7 +764,16 @@
       "kumpulan": "Guru",
       "kelas": "Guru Damping 5 USM",
       "tugasan": [
-        { "kategori": "Kurikulum", "unit": "Pusat Sumber Sekolah (Induk & Kerja)", "peranan": "Penyelaras" }
+        { "kategori": "Kurikulum", "unit": "Pusat Sumber Sekolah (Induk & Kerja)", "peranan": "Penyelaras" },
+        { "kategori": "HEM", "unit": "SPBT", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Kantin", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "TKRS", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Persatuan Bahasa Melayu", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Badminton", "peranan": "Ketua Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Kuning", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Badminton", "peranan": "Dokumentasi" },
+        { "kategori": "Kokurikulum", "unit": "Sanggar Bahasa", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Karnival Kesenian & Kebudayaan", "peranan": "Pembantu Jurulatih" }
       ],
       "catatan": "Guru Perpustakaan & Media (GPM); mengajar Bahasa Melayu."
     },
@@ -528,8 +791,17 @@
         { "kategori": "Pentadbiran", "unit": "PIBG (Guru)", "peranan": "AJK" },
         { "kategori": "Pentadbiran", "unit": "SPSK", "peranan": "AJK" },
         { "kategori": "Kurikulum", "unit": "SPL KPM", "peranan": "Setiausaha" },
+        { "kategori": "Kurikulum", "unit": "PLC / KT", "peranan": "Setiausaha" },
         { "kategori": "Kurikulum", "unit": "Panitia Bahasa Arab", "peranan": "Setiausaha" },
-        { "kategori": "Kurikulum", "unit": "Panitia Bahasa Arab (Tahun 1 & 2)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "Panitia Bahasa Arab (Tahun 1 & 2)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "3K", "peranan": "Penyelaras" },
+        { "kategori": "Kokurikulum", "unit": "PPIM", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Kelab KCJ", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Sepak Takraw", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Merah", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Sepak Takraw", "peranan": "Pengurus" },
+        { "kategori": "Kokurikulum", "unit": "Koakademik Pend. Islam / MTQ", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Tugas Khas Program PPIM", "peranan": "AJK" }
       ],
       "catatan": ""
     },
@@ -542,8 +814,16 @@
       "kelas": "Guru Kelas 2 UM",
       "tugasan": [
         { "kategori": "Pentadbiran", "unit": "LADAP / Perkembangan Staf", "peranan": "AJK" },
-        { "kategori": "Kurikulum", "unit": "Tahun 2", "peranan": "Ketua" },
-        { "kategori": "Kurikulum", "unit": "Panitia Bahasa Arab (Tahun 3 & 4)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "Tahun 2", "peranan": "Penyelaras" },
+        { "kategori": "Kurikulum", "unit": "Panitia Bahasa Arab (Tahun 3 & 4)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "JK Tertinggi Hal Ehwal Murid", "peranan": "Naib Setiausaha" },
+        { "kategori": "HEM", "unit": "Pendaftaran / Rekod", "peranan": "Penyelaras" },
+        { "kategori": "Kokurikulum", "unit": "PPIM", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Kelab Doktor Muda", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Sepak Takraw", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Hijau", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Sepak Takraw", "peranan": "Dokumentasi" },
+        { "kategori": "Kokurikulum", "unit": "Koakademik Pend. Islam / MTQ", "peranan": "Jurulatih" }
       ],
       "catatan": ""
     },
@@ -556,13 +836,25 @@
       "kelas": "Guru Damping 6 UM",
       "tugasan": [
         { "kategori": "Pentadbiran", "unit": "PIBG (Guru)", "peranan": "Bendahari" },
-        { "kategori": "Pentadbiran", "unit": "SPSK", "peranan": "Penyelaras" },
-        { "kategori": "Pentadbiran", "unit": "Unit Makmal Sains", "peranan": "Setiausaha" },
+        { "kategori": "Pentadbiran", "unit": "SPSK", "peranan": "AJK" },
+        { "kategori": "Pentadbiran", "unit": "Unit Bilik Khas: Makmal Sains", "peranan": "Penyelaras" },
         { "kategori": "Kurikulum", "unit": "Panitia Sains", "peranan": "Ketua Panitia" },
         { "kategori": "Kurikulum", "unit": "STEM", "peranan": "Penyelaras" },
         { "kategori": "Kurikulum", "unit": "Program PKL (Kurikulum & SPPB)", "peranan": "Penyelaras" },
+        { "kategori": "Kurikulum", "unit": "HAK", "peranan": "Setiausaha" },
         { "kategori": "Kurikulum", "unit": "Tahun 6", "peranan": "Penolong Penyelaras" },
-        { "kategori": "Kurikulum", "unit": "Panitia Sains (Tahun 5 & 6)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "Kurikulum Persekolahan 2027 (KP 2027)", "peranan": "AJK" },
+        { "kategori": "Kurikulum", "unit": "Panitia Sains (Tahun 5 & 6)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Bencana Alam", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Daftar Tahun 6", "peranan": "Setiausaha" },
+        { "kategori": "HEM", "unit": "Kantin", "peranan": "Penyelaras" },
+        { "kategori": "Kokurikulum", "unit": "TKRS", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Kelab Doktor Muda", "peranan": "Ketua Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Badminton", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Biru", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Badminton", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Saintis Muda", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Pertandingan Kawad Kaki", "peranan": "Dokumentasi" }
       ],
       "catatan": ""
     },
@@ -574,13 +866,25 @@
       "kumpulan": "Guru",
       "kelas": "Guru Kelas 5 UM",
       "tugasan": [
-        { "kategori": "Pentadbiran", "unit": "Unit Bilik Mesyuarat", "peranan": "Setiausaha" },
+        { "kategori": "Pentadbiran", "unit": "Unit Bilik Khas: Bilik Mesyuarat", "peranan": "Penyelaras" },
         { "kategori": "Pentadbiran", "unit": "PIBG (Guru)", "peranan": "AJK" },
         { "kategori": "Pentadbiran", "unit": "Majlis Rasmi & Protokol", "peranan": "AJK" },
         { "kategori": "Kurikulum", "unit": "Panitia Pendidikan Seni Visual/Muzik", "peranan": "Ketua Panitia" },
-        { "kategori": "Kurikulum", "unit": "Tahun 5", "peranan": "Ketua" },
+        { "kategori": "Kurikulum", "unit": "Tahun 5", "peranan": "Penyelaras" },
+        { "kategori": "Kurikulum", "unit": "Kurikulum Persekolahan 2027 (KP 2027)", "peranan": "AJK" },
         { "kategori": "Kurikulum", "unit": "Panitia Bahasa Melayu (Tahun 5)", "peranan": "AJK" },
-        { "kategori": "Kurikulum", "unit": "Panitia Seni Visual/Muzik (Tahun 6)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "Panitia Seni Visual/Muzik (Tahun 6)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Kebersihan", "peranan": "Penyelaras" },
+        { "kategori": "Kokurikulum", "unit": "PPIM", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Sains Pertanian", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Catur", "peranan": "Ketua Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Kuning", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Catur", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Koakademik Bahasa Melayu", "peranan": "Penyelaras" },
+        { "kategori": "Kokurikulum", "unit": "Bicara Berirama", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Pidato / Bercerita", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Deklamasi Sajak", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Makanan & Minuman Perkhemahan Perdana", "peranan": "AJK" }
       ],
       "catatan": ""
     },
@@ -592,10 +896,17 @@
       "kumpulan": "Guru",
       "kelas": "Guru Damping 2 UKM",
       "tugasan": [
+        { "kategori": "Pentadbiran", "unit": "Unit Bilik Khas: Bilik UBK", "peranan": "Penyelaras" },
         { "kategori": "Pentadbiran", "unit": "Majlis Rasmi & Protokol", "peranan": "AJK" },
-        { "kategori": "HEM", "unit": "Unit Bilik UBK", "peranan": "Setiausaha" },
-        { "kategori": "HEM", "unit": "Bimbingan & Kaunseling", "peranan": "Penyelaras" },
-        { "kategori": "HEM", "unit": "Psikometrik (SPPB)", "peranan": "Penyelaras" }
+        { "kategori": "Kurikulum", "unit": "Psikometrik (SPPB)", "peranan": "Penyelaras" },
+        { "kategori": "HEM", "unit": "Unit Bimbingan & Kaunseling (UBK)", "peranan": "Penyelaras" },
+        { "kategori": "HEM", "unit": "Guru Penyayang", "peranan": "Penyelaras" },
+        { "kategori": "HEM", "unit": "Data HEM", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "TKRS", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Kelab KCJ", "peranan": "Ketua Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Catur", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Kuning", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Sepak Takraw", "peranan": "Jurulatih" }
       ],
       "catatan": ""
     },
@@ -607,10 +918,19 @@
       "kumpulan": "Guru",
       "kelas": "Guru Damping 3 UM",
       "tugasan": [
+        { "kategori": "Pentadbiran", "unit": "Unit Bilik Khas: Bilik UBK", "peranan": "Penolong Penyelaras" },
         { "kategori": "Pentadbiran", "unit": "Kelab Guru & Staf (BAKSI)", "peranan": "AJK" },
-        { "kategori": "HEM", "unit": "Unit Bilik UBK", "peranan": "Penolong Setiausaha" },
         { "kategori": "Kurikulum", "unit": "Panitia Pendidikan Islam", "peranan": "Ketua Panitia" },
-        { "kategori": "Kurikulum", "unit": "PAFA (Kurikulum & SPPB)", "peranan": "Penyelaras" }
+        { "kategori": "Kurikulum", "unit": "PAFA (Kurikulum & SPPB)", "peranan": "Penyelaras" },
+        { "kategori": "Kurikulum", "unit": "Kurikulum Persekolahan 2027 (KP 2027)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Unit Bimbingan & Kaunseling (UBK)", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "PPIM", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Persatuan Agama Islam", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Memanah", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Biru", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Seni Silat Gayung", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Koakademik Pend. Islam / MTQ", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Program PPIM", "peranan": "Setiausaha" }
       ],
       "catatan": ""
     },
@@ -622,10 +942,20 @@
       "kumpulan": "Guru",
       "kelas": "Guru Damping 1 UKM",
       "tugasan": [
+        { "kategori": "Pentadbiran", "unit": "Unit Bilik Khas: SPBT", "peranan": "Penyelaras" },
         { "kategori": "Pentadbiran", "unit": "Majlis Rasmi & Protokol", "peranan": "Setiausaha" },
-        { "kategori": "HEM", "unit": "Unit SPBT", "peranan": "Setiausaha" },
         { "kategori": "Kurikulum", "unit": "Panitia Pendidikan Islam", "peranan": "Setiausaha" },
-        { "kategori": "Kurikulum", "unit": "BBM (PSS)", "peranan": "Penyelaras" }
+        { "kategori": "Kurikulum", "unit": "BBM (PSS)", "peranan": "Penyelaras" },
+        { "kategori": "HEM", "unit": "Lawatan", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Unit SPBT", "peranan": "Penyelaras" },
+        { "kategori": "Kokurikulum", "unit": "BSMM", "peranan": "Ketua Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Persatuan Agama Islam", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Memanah", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Kuning", "peranan": "Ketua Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Merentas Desa", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Koakademik Pend. Islam / MTQ", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Program BSMM", "peranan": "Pengurus" },
+        { "kategori": "Kokurikulum", "unit": "Perkhemahan Perdana", "peranan": "Kem Komandan" }
       ],
       "catatan": ""
     },
@@ -637,13 +967,27 @@
       "kumpulan": "Guru",
       "kelas": "Guru Kelas 4 USM",
       "tugasan": [
+        { "kategori": "Pentadbiran", "unit": "Unit Bilik Khas: SPBT", "peranan": "Penolong Penyelaras" },
         { "kategori": "Pentadbiran", "unit": "Hari Guru", "peranan": "Penyelaras" },
-        { "kategori": "HEM", "unit": "Unit SPBT", "peranan": "Penolong Setiausaha" },
         { "kategori": "Kurikulum", "unit": "Pendekatan Bertema / Program Sekolah Bertema", "peranan": "Penyelaras" },
         { "kategori": "Kurikulum", "unit": "Tahun 4", "peranan": "Penolong Penyelaras" },
         { "kategori": "Kurikulum", "unit": "PSS Induk & Kerja", "peranan": "Setiausaha" },
         { "kategori": "Kurikulum", "unit": "Bilik Tayang", "peranan": "Penyelaras" },
-        { "kategori": "Kurikulum", "unit": "Panitia Bahasa Inggeris (Tahun 1)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "MBMMBI", "peranan": "AJK" },
+        { "kategori": "Kurikulum", "unit": "HIP", "peranan": "AJK" },
+        { "kategori": "Kurikulum", "unit": "Panitia Bahasa Inggeris (Tahun 1)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Disiplin", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Unit SPBT", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Pandu Puteri Tunas", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Persatuan Bahasa Inggeris", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Sukan & Permainan", "peranan": "Penyelaras" },
+        { "kategori": "Kokurikulum", "unit": "Olahraga", "peranan": "Dokumentasi" },
+        { "kategori": "Kokurikulum", "unit": "Olahraga", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Kuning", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Penilaian & Penganugerahan Kokurikulum", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "Choral Speaking", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Koakademik Bahasa Inggeris", "peranan": "Dokumentasi" },
+        { "kategori": "Kokurikulum", "unit": "Kecerdasan & Kecemasan Perkhemahan Perdana", "peranan": "AJK" }
       ],
       "catatan": ""
     },
@@ -656,10 +1000,18 @@
       "kelas": "Guru Kelas 2 UKM",
       "tugasan": [
         { "kategori": "Pentadbiran", "unit": "Mesyuarat Guru & Staf", "peranan": "Penolong Setiausaha" },
-        { "kategori": "Pentadbiran", "unit": "Kelab Guru & Staf (BAKSI)", "peranan": "Bendahari" },
-        { "kategori": "HEM", "unit": "Unit Bilik Kesihatan", "peranan": "Setiausaha" },
+        { "kategori": "Pentadbiran", "unit": "Kelab Guru & Staf (BAKSI)", "peranan": "AJK" },
+        { "kategori": "Pentadbiran", "unit": "Unit Bilik Khas: Bilik Kesihatan", "peranan": "Penyelaras" },
         { "kategori": "Kurikulum", "unit": "PBS (Kurikulum)", "peranan": "Penyelaras" },
-        { "kategori": "Kurikulum", "unit": "Panitia Pendidikan Islam (Tahun 3)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "Panitia Pendidikan Islam (Tahun 3)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Kesihatan", "peranan": "Penyelaras" },
+        { "kategori": "Kokurikulum", "unit": "PPIM", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Persatuan Agama Islam", "peranan": "Ketua Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Badminton", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Kuning", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Badminton", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Koakademik Pend. Islam / MTQ", "peranan": "Pengurus" },
+        { "kategori": "Kokurikulum", "unit": "Program PPIM", "peranan": "Dokumentasi" }
       ],
       "catatan": ""
     },
@@ -671,15 +1023,26 @@
       "kumpulan": "Guru",
       "kelas": "Guru Damping 5 UKM",
       "tugasan": [
+        { "kategori": "Pentadbiran", "unit": "Unit Bilik Khas: Bilik ICT", "peranan": "Penyelaras" },
         { "kategori": "Pentadbiran", "unit": "ICT / Pendigitalan Sekolah", "peranan": "Setiausaha" },
         { "kategori": "Pentadbiran", "unit": "e-RPH", "peranan": "Penyelaras" },
-        { "kategori": "Pentadbiran", "unit": "Unit Makmal Komputer", "peranan": "Setiausaha" },
-        { "kategori": "Kokurikulum", "unit": "Unit Stor Sukan & Peralatan", "peranan": "Penolong Setiausaha" },
-        { "kategori": "Kokurikulum", "unit": "SEGAK & BMI 5-9T (Kurikulum & SPPB)", "peranan": "Penyelaras" },
+        { "kategori": "Pentadbiran", "unit": "Unit Bilik Khas: Stor Sukan", "peranan": "Penolong Penyelaras" },
         { "kategori": "Kurikulum", "unit": "Panitia PJPK", "peranan": "Ketua Panitia" },
         { "kategori": "Kurikulum", "unit": "ICT", "peranan": "Penyelaras" },
+        { "kategori": "Kurikulum", "unit": "SEGAK & BMI 5-9T (Kurikulum & SPPB)", "peranan": "Penyelaras" },
         { "kategori": "Kurikulum", "unit": "Panitia PJPK (Tahun 1)", "peranan": "AJK" },
-        { "kategori": "Kurikulum", "unit": "Panitia RBT (Tahun 5)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "Panitia RBT (Tahun 5)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Disiplin", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "PSS", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "Sukan", "peranan": "Penolong Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Pengakap", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Kelab Komputer / ICT", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Olahraga", "peranan": "Ketua Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Induk Majlis Sukan Sekolah", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "Olahraga", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Penilaian & Penganugerahan Kokurikulum", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "JK Data Penilaian Unit Kokurikulum", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "Karnival RBT", "peranan": "Jurulatih" }
       ],
       "catatan": ""
     },
@@ -692,9 +1055,22 @@
       "kelas": "Guru Kelas 1 UM",
       "tugasan": [
         { "kategori": "Pentadbiran", "unit": "PIBG (Guru)", "peranan": "AJK" },
-        { "kategori": "Kurikulum", "unit": "Transisi Tahun 1", "peranan": "Penyelaras" },
+        { "kategori": "Kurikulum", "unit": "Tahun 1 / Transisi Tahun 1", "peranan": "Penyelaras" },
         { "kategori": "Kurikulum", "unit": "PSS Induk", "peranan": "Bendahari" },
-        { "kategori": "Kurikulum", "unit": "Panitia Pendidikan Islam (Tahun 1)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "Panitia Pendidikan Islam (Tahun 1)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Keselamatan", "peranan": "Penyelaras" },
+        { "kategori": "Kokurikulum", "unit": "Kokurikulum", "peranan": "Penolong Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "TKRS", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Sains Pertanian", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Badminton", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Induk Majlis Sukan Sekolah", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Biru", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Badminton", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Penilaian & Penganugerahan Kokurikulum", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "JK Data Penilaian Unit Kokurikulum", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "Koakademik Pend. Islam / MTQ", "peranan": "Dokumentasi" },
+        { "kategori": "Kokurikulum", "unit": "Kursus Kenaikan Pangkat TKRS", "peranan": "Dokumentasi" },
+        { "kategori": "Kokurikulum", "unit": "Perkhemahan Perdana", "peranan": "Bendahari" }
       ],
       "catatan": ""
     },
@@ -707,15 +1083,30 @@
       "kelas": "Guru Kelas 6 UKM",
       "tugasan": [
         { "kategori": "Pentadbiran", "unit": "PIBG (Guru)", "peranan": "Setiausaha" },
-        { "kategori": "Pentadbiran", "unit": "Hari Kecemerlangan", "peranan": "Penyelaras" },
+        { "kategori": "Pentadbiran", "unit": "Hari Anugerah Kecemerlangan", "peranan": "Penyelaras" },
         { "kategori": "Pentadbiran", "unit": "e-Sarana", "peranan": "Setiausaha" },
-        { "kategori": "Pentadbiran", "unit": "Unit Dewan Rafulin", "peranan": "Penolong Setiausaha" },
+        { "kategori": "Pentadbiran", "unit": "Unit Bilik Khas: Dewan Rafulin", "peranan": "Penolong Penyelaras" },
         { "kategori": "Pentadbiran", "unit": "ICT / Pendigitalan Sekolah", "peranan": "Jurulatih" },
         { "kategori": "Kurikulum", "unit": "Panitia Bahasa Inggeris", "peranan": "Ketua Panitia" },
-        { "kategori": "Kurikulum", "unit": "Tahun 6", "peranan": "Ketua" },
+        { "kategori": "Kurikulum", "unit": "Tahun 6", "peranan": "Penyelaras" },
         { "kategori": "Kurikulum", "unit": "HAK", "peranan": "Penyelaras" },
+        { "kategori": "Kurikulum", "unit": "Kurikulum Persekolahan 2027 (KP 2027)", "peranan": "AJK" },
+        { "kategori": "Kurikulum", "unit": "MBMMBI", "peranan": "AJK" },
+        { "kategori": "Kurikulum", "unit": "HIP", "peranan": "AJK" },
+        { "kategori": "Kurikulum", "unit": "Jadual Waktu", "peranan": "AJK" },
         { "kategori": "Kurikulum", "unit": "Panitia Bahasa Inggeris (Tahun 5)", "peranan": "AJK" },
-        { "kategori": "Kurikulum", "unit": "Panitia Seni Visual/Muzik (Tahun 4)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "Panitia Seni Visual/Muzik (Tahun 4)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Program Khas", "peranan": "Setiausaha" },
+        { "kategori": "HEM", "unit": "Guru Penyayang", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Pandu Puteri Tunas", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Kelab Komputer / ICT", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Bola Sepak", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Biru", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Bola Sepak", "peranan": "Dokumentasi" },
+        { "kategori": "Kokurikulum", "unit": "Choral Speaking", "peranan": "Guru Bantu" },
+        { "kategori": "Kokurikulum", "unit": "Storytelling", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Poetry Recitation", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Tugas Khas Program Pandu Puteri", "peranan": "AJK" }
       ],
       "catatan": ""
     },
@@ -729,12 +1120,22 @@
       "tugasan": [
         { "kategori": "Pentadbiran", "unit": "Pegawai Aset / Pengurusan Aset Alih Kerajaan & Stor", "peranan": "Setiausaha" },
         { "kategori": "Pentadbiran", "unit": "e-RPH", "peranan": "Setiausaha" },
-        { "kategori": "Pentadbiran", "unit": "Unit Makmal Komputer", "peranan": "Penolong Setiausaha" },
+        { "kategori": "Pentadbiran", "unit": "Unit Bilik Khas: Bilik ICT", "peranan": "Penolong Penyelaras" },
         { "kategori": "Pentadbiran", "unit": "ICT / Pendigitalan Sekolah", "peranan": "Jurulatih" },
-        { "kategori": "Kurikulum", "unit": "Tahun 4", "peranan": "Ketua" },
+        { "kategori": "Kurikulum", "unit": "Tahun 4", "peranan": "Penyelaras" },
         { "kategori": "Kurikulum", "unit": "MMI", "peranan": "Penyelaras" },
         { "kategori": "Kurikulum", "unit": "DELIMa Sekolah", "peranan": "Penyelaras" },
-        { "kategori": "Kurikulum", "unit": "Panitia Bahasa Inggeris (Tahun 4)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "Panitia Bahasa Inggeris (Tahun 4)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Data HEM", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Sukan", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Induk Unit Kokurikulum", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "Pengakap", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Persatuan Bahasa Inggeris", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Catur", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Induk Majlis Sukan Sekolah", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "Catur / Beyblade", "peranan": "Pengurus" },
+        { "kategori": "Kokurikulum", "unit": "JK Data Penilaian Unit Kokurikulum", "peranan": "AJK" },
+        { "kategori": "Kokurikulum", "unit": "Peralatan Perkhemahan Perdana", "peranan": "AJK" }
       ],
       "catatan": "Mengajar Pemulihan Khas."
     },
@@ -746,9 +1147,16 @@
       "kumpulan": "Guru",
       "kelas": "",
       "tugasan": [
-        { "kategori": "Pentadbiran", "unit": "Unit Dewan Rafulin", "peranan": "Setiausaha" },
+        { "kategori": "Pentadbiran", "unit": "Unit Bilik Khas: Dewan Rafulin", "peranan": "Penyelaras" },
         { "kategori": "Kurikulum", "unit": "Prasekolah", "peranan": "Guru Prasekolah" },
-        { "kategori": "Kurikulum", "unit": "JK Prasekolah", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "JK Prasekolah", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Kebersihan Kelas", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Lawatan", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Pengakap", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Sains Pertanian", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Catur", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Biru", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Catur", "peranan": "Jurulatih" }
       ],
       "catatan": "Guru Prasekolah."
     },
@@ -760,17 +1168,29 @@
       "kumpulan": "Guru",
       "kelas": "Guru Damping 6 USM",
       "tugasan": [
-        { "kategori": "Pentadbiran", "unit": "SK@S & Data", "peranan": "Setiausaha" },
+        { "kategori": "Pentadbiran", "unit": "SK@S & Data", "peranan": "AJK" },
         { "kategori": "Pentadbiran", "unit": "PSO", "peranan": "AJK" },
         { "kategori": "Pentadbiran", "unit": "Buku Pengurusan & Pentadbiran Sekolah", "peranan": "AJK" },
         { "kategori": "Pentadbiran", "unit": "LADAP", "peranan": "AJK" },
         { "kategori": "Pentadbiran", "unit": "e-RPH", "peranan": "AJK" },
         { "kategori": "Pentadbiran", "unit": "Kelab Guru & Staf (BAKSI)", "peranan": "Naib Pengerusi" },
         { "kategori": "Kurikulum", "unit": "Kurikulum", "peranan": "Setiausaha" },
+        { "kategori": "Kurikulum", "unit": "Kurikulum Persekolahan 2027 (KP 2027)", "peranan": "Setiausaha" },
         { "kategori": "Kurikulum", "unit": "HIP", "peranan": "Penyelaras" },
         { "kategori": "Kurikulum", "unit": "KBAT / i-THINK & PAK21", "peranan": "Penyelaras" },
+        { "kategori": "Kurikulum", "unit": "MBMMBI", "peranan": "AJK" },
+        { "kategori": "Kurikulum", "unit": "Jadual Waktu", "peranan": "AJK" },
         { "kategori": "Kurikulum", "unit": "Panitia Bahasa Inggeris (Tahun 6)", "peranan": "AJK" },
-        { "kategori": "Kurikulum", "unit": "Panitia Seni Visual/Muzik (Tahun 5)", "peranan": "AJK" }
+        { "kategori": "Kurikulum", "unit": "Panitia Seni Visual/Muzik (Tahun 5)", "peranan": "AJK" },
+        { "kategori": "HEM", "unit": "Pengawas", "peranan": "Penyelaras" },
+        { "kategori": "Kokurikulum", "unit": "BSMM", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Sains Pertanian", "peranan": "Guru Penasihat" },
+        { "kategori": "Kokurikulum", "unit": "Bola Jaring", "peranan": "Setiausaha" },
+        { "kategori": "Kokurikulum", "unit": "Rumah Hijau", "peranan": "Guru Rumah" },
+        { "kategori": "Kokurikulum", "unit": "Bola Jaring", "peranan": "Pengurus" },
+        { "kategori": "Kokurikulum", "unit": "Koakademik Bahasa Inggeris", "peranan": "Pengurus" },
+        { "kategori": "Kokurikulum", "unit": "Choral Speaking", "peranan": "Jurulatih" },
+        { "kategori": "Kokurikulum", "unit": "Perkhemahan Perdana", "peranan": "AJK" }
       ],
       "catatan": ""
     }
