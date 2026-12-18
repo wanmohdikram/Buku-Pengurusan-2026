@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buku Pengurusan Sekolah 2026 — SK Ijok (BBA3011)</title>
+  <meta name="description" content="Direktori interaktif tugasan guru dan barisan pentadbir Buku Pengurusan Sekolah 2026, Sekolah Kebangsaan Ijok (BBA3011).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header Korporat -->
+  <header class="site-header">
+    <div class="header-bg-pattern" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <div class="brand-block">
+        <div class="school-crest" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3L2 8l10 5 10-5-10-5z"/>
+            <path d="M6 10.5v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/>
+            <path d="M22 8v6"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-badge" id="schoolSession">Sesi Akademik 2026</span>
+          <h1 class="site-title">Buku Pengurusan Sekolah 2026</h1>
+          <p class="site-subtitle" id="schoolMeta">Sekolah Kebangsaan Ijok (BBA3011) &bull; 45600 Bestari Jaya, Selangor</p>
+        </div>
+      </div>
+
+      <div class="header-actions no-print">
+        <button type="button" id="btnPrint" class="btn btn-gold" title="Cetak atau simpan senarai sebagai PDF">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 9V2h12v7"/>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+            <rect x="6" y="14" width="12" height="8" rx="1"/>
+          </svg>
+          <span>Cetak / Simpan PDF</span>
+        </button>
+      </div>
+    </div>
+    <div class="gold-accent-bar" aria-hidden="true"></div>
+  </header>
+
+  <!-- Ringkasan Statistik -->
+  <section class="stats-strip no-print" aria-label="Ringkasan statistik">
+    <div class="container">
+      <div class="stats-grid" id="statsGrid">
+        <div class="stat-card">
+          <span class="stat-value" id="statGuru">—</span>
+          <span class="stat-label">Jumlah Guru &amp; Pentadbir</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value" id="statTugasan">—</span>
+          <span class="stat-label">Jumlah Tugasan Berdaftar</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value" id="statPentadbir">—</span>
+          <span class="stat-label">Barisan Pentadbir</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value" id="statDipapar">—</span>
+          <span class="stat-label">Rekod Dipaparkan</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kandungan Utama -->
+  <main class="container main-content">
+    <!-- Nota Sumber Dokumen -->
+    <aside class="source-note" id="sourceNote" role="note">
+      <svg class="note-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="10"/>
+        <line x1="12" y1="16" x2="12" y2="12"/>
+        <line x1="12" y1="8" x2="12.01" y2="8"/>
+      </svg>
+      <p id="sourceNoteText">Memuat maklumat sumber dokumen...</p>
+    </aside>
+
+    <!-- Panel Kawalan: Carian & Penapis -->
+    <section class="controls-panel no-print" aria-label="Carian dan penapis tugasan">
+      <div class="search-row">
+        <div class="search-wrapper">
+          <svg class="search-icon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          <input
+            type="search"
+            id="searchInput"
+            class="search-input"
+            placeholder="Taip nama guru, jawatan, unit atau jawatankuasa untuk memaparkan rekod..."
+            autocomplete="off"
+            aria-label="Cari nama guru, jawatan, unit atau jawatankuasa"
+          >
+          <button type="button" id="btnClearSearch" class="clear-search-btn" aria-label="Kosongkan carian" hidden>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"/>
+              <line x1="6" y1="6" x2="18" y2="18"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="sort-wrapper">
+          <label for="sortSelect" class="sr-only">Susun mengikut</label>
+          <select id="sortSelect" class="sort-select" aria-label="Susun senarai guru">
+            <option value="default">Susunan Rasmi (Pentadbir &amp; A–Z)</option>
+            <option value="nama-asc">Nama Guru (A–Z)</option>
+            <option value="nama-desc">Nama Guru (Z–A)</option>
+            <option value="tugasan-desc">Tugasan Terbanyak</option>
+            <option value="tugasan-asc">Tugasan Paling Sedikit</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Penapis Kategori -->
+      <div class="filter-bar" role="tablist" aria-label="Penapis kategori unit">
+        <button type="button" class="filter-chip active" data-category="Semua" role="tab" aria-selected="true">
+          <span>Semua</span>
+          <span class="chip-count" id="count-Semua">0</span>
+        </button>
+        <button type="button" class="filter-chip" data-category="Pentadbiran" role="tab" aria-selected="false">
+          <span class="chip-dot dot-pentadbiran" aria-hidden="true"></span>
+          <span>Pentadbiran</span>
+          <span class="chip-count" id="count-Pentadbiran">0</span>
+        </button>
+        <button type="button" class="filter-chip" data-category="Kurikulum" role="tab" aria-selected="false">
+          <span class="chip-dot dot-kurikulum" aria-hidden="true"></span>
+          <span>Kurikulum</span>
+          <span class="chip-count" id="count-Kurikulum">0</span>
+        </button>
+        <button type="button" class="filter-chip" data-category="HEM" role="tab" aria-selected="false">
+          <span class="chip-dot dot-hem" aria-hidden="true"></span>
+          <span>Hal Ehwal Murid (HEM)</span>
+          <span class="chip-count" id="count-HEM">0</span>
+        </button>
+        <button type="button" class="filter-chip" data-category="Kokurikulum" role="tab" aria-selected="false">
+          <span class="chip-dot dot-kokurikulum" aria-hidden="true"></span>
+          <span>Kokurikulum</span>
+          <span class="chip-count" id="count-Kokurikulum">0</span>
+        </button>
+      </div>
+
+      <!-- Ringkasan Aktif + Legenda Lencana Peranan -->
+      <div class="meta-bar">
+        <p class="result-summary" id="resultSummary">Menyediakan data...</p>
+        <div class="role-legend" aria-label="Petunjuk warna peranan">
+          <span class="legend-title">Peranan:</span>
+          <span class="role-badge role-pengerusi">Pengerusi / Ketua</span>
+          <span class="role-badge role-setiausaha">Setiausaha / Bendahari</span>
+          <span class="role-badge role-penyelaras">Penyelaras</span>
+          <span class="role-badge role-ajk">AJK</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tajuk Cetak (Hanya kelihatan semasa @media print) -->
+    <div class="print-meta only-print" id="printMeta"></div>
+
+    <!-- Grid Kad Tugasan Guru -->
+    <section id="teacherGrid" class="teacher-grid" aria-live="polite" aria-label="Senarai kad tugasan guru">
+      <!-- Dijana secara dinamik oleh js/app.js -->
+    </section>
+
+    <!-- Paparan Awal (Sebelum Carian Dibuat) -->
+    <section id="initialState" class="empty-state initial-state" aria-live="polite">
+      <div class="empty-icon initial-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"/>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+      </div>
+      <h2>Cari Rekod Tugasan Guru</h2>
+      <p id="initialStateText">Taip nama guru, unit atau jawatankuasa pada kotak carian di atas untuk memaparkan rekod tugasan.</p>
+    </section>
+
+    <!-- Paparan Kosong (Empty State) -->
+    <section id="emptyState" class="empty-state" hidden aria-live="polite">
+      <div class="empty-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"/>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          <line x1="8" y1="11" x2="14" y2="11"/>
+        </svg>
+      </div>
+      <h2>Tiada Rekod Ditemui</h2>
+      <p id="emptyStateText">Maaf, tiada guru atau unit yang sepadan dengan kata kunci carian anda.</p>
+      <button type="button" id="btnResetFilters" class="btn btn-royal">Set Semula Carian &amp; Penapis</button>
+    </section>
+
+    <!-- Paparan Ralat Muatan Data (cth. dibuka terus melalui file://) -->
+    <section id="errorState" class="empty-state error-state" hidden aria-live="assertive">
+      <div class="empty-icon error-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+          <line x1="12" y1="9" x2="12" y2="13"/>
+          <line x1="12" y1="17" x2="12.01" y2="17"/>
+        </svg>
+      </div>
+      <h2>Gagal Memuatkan <code>data/guru.json</code></h2>
+      <p>
+        Pelayar menyekat capaian <code>fetch()</code> apabila fail dibuka terus melalui protokol <code>file://</code>.
+        Sila jalankan melalui pelayan tempatan (contoh: VS Code <em>Live Server</em> atau <code>python -m http.server</code>),
+        atau pilih fail <code>data/guru.json</code> secara manual di bawah.
+      </p>
+      <div class="error-actions">
+        <label for="filePicker" class="btn btn-royal file-picker-label">
+          <span>Muat Fail guru.json</span>
+          <input type="file" id="filePicker" accept=".json,application/json" hidden>
+        </label>
+        <button type="button" id="btnRetryFetch" class="btn btn-outline">Cuba Semula</button>
+      </div>
+    </section>
+
+    <!-- Tugasan Umum & Mandatori Semua Guru -->
+    <section id="mandatorySection" class="mandatory-section" hidden>
+      <button type="button" id="btnToggleMandatory" class="mandatory-toggle no-print" aria-expanded="false" aria-controls="mandatoryBody">
+        <div class="mandatory-toggle-left">
+          <span class="mandatory-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 11l3 3L22 4"/>
+              <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+            </svg>
+          </span>
+          <div>
+            <h2>Tugasan Umum &amp; Mandatori Semua Guru</h2>
+            <p>Ringkasan kewajipan harian, kehadiran, disiplin dan protokol rasmi Sesi Akademik 2026</p>
+          </div>
+        </div>
+        <svg class="chevron-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="6 9 12 15 18 9"/>
+        </svg>
+      </button>
+      <h2 class="only-print mandatory-print-heading">Tugasan Umum &amp; Mandatori Semua Guru</h2>
+      <div id="mandatoryBody" class="mandatory-body" hidden>
+        <div class="mandatory-grid" id="mandatoryGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Kaki Halaman -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 <strong id="footerSchool">Sekolah Kebangsaan Ijok (BBA3011)</strong> &mdash; Buku Pengurusan Sekolah Digital</p>
+      <p class="footer-sub no-print">Dikemas kini melalui fail <code>data/guru.json</code></p>
+    </div>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
