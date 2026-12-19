@@ -910,7 +910,6 @@ code {
 
 /* Catatan Tambahan Kad */
 .card-note {
-  margin-top: auto;
   padding: 0.65rem 1.15rem;
   background: #fbfcfe;
   border-top: 1px solid var(--border);
@@ -921,6 +920,44 @@ code {
 
 .card-note strong {
   color: var(--text-secondary);
+}
+
+/* Butang Tindakan Surat Lantikan pada Kad */
+.card-action-strip {
+  padding: 0.6rem 1.15rem;
+  background: #ffffff;
+  border-bottom: 1px solid var(--border);
+}
+
+.btn-letter {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--royal-900);
+  background: linear-gradient(135deg, #fdf8e6 0%, #f7ecc1 100%);
+  border: 1px solid var(--gold-400);
+  border-radius: var(--radius-sm);
+  padding: 0.56rem 0.9rem;
+  cursor: pointer;
+  transition: transform var(--transition), background-color var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.btn-letter:hover {
+  background: linear-gradient(135deg, var(--gold-400) 0%, var(--gold-500) 100%);
+  color: var(--royal-950);
+  border-color: var(--gold-500);
+  box-shadow: 0 3px 10px rgba(201, 162, 39, 0.3);
+  transform: translateY(-1px);
+}
+
+.btn-letter:focus-visible {
+  outline: 2px solid var(--royal-800);
+  outline-offset: 2px;
 }
 
 /* Sorotan Kata Kunci Carian */
@@ -1104,6 +1141,326 @@ mark.search-hl {
 }
 
 /* ==========================================================================
+   Modal & Kertas Surat Lantikan Rasmi
+   ========================================================================== */
+
+body.modal-open {
+  overflow: hidden;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(12, 29, 70, 0.68);
+  backdrop-filter: blur(3px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.modal-dialog {
+  width: 100%;
+  max-width: 920px;
+  max-height: 94vh;
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  background: linear-gradient(135deg, var(--royal-950) 0%, var(--royal-800) 100%);
+  color: #ffffff;
+  border-bottom: 3px solid var(--gold-400);
+}
+
+.modal-title {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 800;
+}
+
+.modal-subtitle {
+  margin: 0.18rem 0 0;
+  font-size: 0.78rem;
+  color: rgba(226, 232, 240, 0.9);
+}
+
+.modal-close-btn {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: background-color var(--transition);
+}
+
+.modal-close-btn:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.modal-controls {
+  display: grid;
+  grid-template-columns: 100px 0.95fr 0.95fr 0.95fr 1.65fr;
+  gap: 0.65rem;
+  padding: 0.85rem 1.25rem;
+  background: var(--surface-alt);
+  border-bottom: 1px solid var(--border);
+}
+
+.letter-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.22rem;
+  min-width: 0;
+}
+
+.letter-field label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.letter-field input,
+.letter-field select {
+  width: 100%;
+  height: 34px;
+  padding: 0 0.55rem;
+  font-family: inherit;
+  font-size: 0.8rem;
+  color: var(--text);
+  background: #ffffff;
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+}
+
+.letter-field input:focus,
+.letter-field select:focus {
+  outline: none;
+  border-color: var(--royal-800);
+  box-shadow: 0 0 0 2px rgba(30, 58, 138, 0.14);
+}
+
+.modal-preview-scroll {
+  flex: 1;
+  overflow-y: auto;
+  background: #dbe2ec;
+  padding: 1.25rem;
+}
+
+/* Format Rasmi Kertas A4 */
+.letter-paper {
+  width: 100%;
+  max-width: 794px;
+  margin: 0 auto;
+  background: #ffffff;
+  color: #111827;
+  padding: 36px 46px 44px;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.16);
+  font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+  font-size: 10.5pt;
+  line-height: 1.48;
+}
+
+.letter-head {
+  padding-bottom: 6px;
+  border-bottom: 2.5px solid #000000;
+  margin-bottom: 14px;
+}
+
+.letter-head-banner-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.letter-ref-block {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+
+.letter-ref-table {
+  font-size: 9.8pt;
+  border-collapse: collapse;
+}
+
+.letter-ref-table td {
+  padding: 1px 3px;
+}
+
+.letter-ref-table .lr-label {
+  padding-right: 10px;
+}
+
+.letter-recipient {
+  margin: 0 0 16px;
+  line-height: 1.42;
+}
+
+.letter-recipient .lr-kepada {
+  margin-bottom: 14px;
+}
+
+.letter-recipient .lr-name {
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.letter-recipient .lr-ic {
+  font-weight: 700;
+}
+
+.letter-salutation {
+  margin: 0 0 12px;
+}
+
+.letter-title {
+  margin: 0 0 14px;
+  font-size: 10.2pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 1.35;
+}
+
+.letter-para {
+  margin: 0 0 12px;
+  text-align: justify;
+}
+
+.letter-para-indent {
+  text-indent: 0;
+}
+
+.letter-para-num {
+  display: flex;
+  gap: 14px;
+  margin: 0 0 12px;
+  text-align: justify;
+}
+
+.letter-para-num .lp-num {
+  flex-shrink: 0;
+  min-width: 14px;
+}
+
+.letter-units {
+  margin: 10px 0 14px 28px;
+}
+
+.letter-unit-section {
+  margin-bottom: 12px;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.letter-unit-heading {
+  margin: 0 0 5px;
+  font-size: 10pt;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.letter-unit-list {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.letter-unit-list li {
+  margin-bottom: 2px;
+  padding-left: 4px;
+}
+
+.letter-closing {
+  margin-top: 14px;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.letter-mottos {
+  margin: 16px 0;
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+.letter-mottos p {
+  margin: 0;
+}
+
+.letter-sign-space {
+  height: 54px;
+}
+
+.letter-sign-block {
+  line-height: 1.36;
+  font-size: 9.8pt;
+}
+
+.letter-sign-block .ls-name {
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 10.2pt;
+}
+
+.letter-sign-block .ls-detail {
+  text-transform: uppercase;
+  font-size: 8.8pt;
+}
+
+.letter-sk {
+  margin-top: 24px;
+  display: flex;
+  gap: 18px;
+  font-size: 9.5pt;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.letter-sk-list {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.modal-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding: 0.85rem 1.25rem;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+}
+
+.modal-note {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.modal-footer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+/* ==========================================================================
    Kaki Halaman
    ========================================================================== */
 
@@ -1210,6 +1567,35 @@ mark.search-hl {
   .footer-inner {
     flex-direction: column;
     text-align: center;
+  }
+
+  .modal-overlay {
+    padding: 0.45rem;
+  }
+
+  .modal-controls {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .letter-field-wide {
+    grid-column: 1 / -1;
+  }
+
+  .modal-preview-scroll {
+    padding: 0.6rem;
+  }
+
+  .letter-paper {
+    padding: 20px 18px 28px;
+    font-size: 9.2pt;
+  }
+
+  .modal-footer-actions {
+    width: 100%;
+  }
+
+  .modal-footer-actions .btn {
+    flex: 1;
   }
 }
 
@@ -1470,5 +1856,55 @@ mark.search-hl {
     padding: 6pt 0 0 !important;
     margin-top: 10pt;
     font-size: 7.5pt;
+  }
+
+  /* Mod Cetakan Surat Lantikan Rasmi sahaja */
+  body.printing-letter {
+    background: #ffffff !important;
+  }
+
+  body.printing-letter .site-header,
+  body.printing-letter .stats-strip,
+  body.printing-letter .main-content,
+  body.printing-letter .site-footer {
+    display: none !important;
+  }
+
+  body.printing-letter .modal-overlay {
+    position: static !important;
+    inset: auto !important;
+    display: block !important;
+    background: #ffffff !important;
+    backdrop-filter: none !important;
+    padding: 0 !important;
+  }
+
+  body.printing-letter .modal-dialog {
+    max-width: none !important;
+    max-height: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+  }
+
+  body.printing-letter .modal-preview-scroll {
+    padding: 0 !important;
+    overflow: visible !important;
+    background: #ffffff !important;
+  }
+
+  body.printing-letter .letter-paper {
+    max-width: none !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 2mm 4mm !important;
+    box-shadow: none !important;
+    font-size: 10pt !important;
+    line-height: 1.44 !important;
+  }
+
+  body.printing-letter .letter-head-banner-img {
+    width: 100% !important;
+    height: auto !important;
   }
 }
