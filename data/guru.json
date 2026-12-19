@@ -6,6 +6,48 @@
     "sesi": "Sesi Akademik 2026",
     "catatan": "Data lengkap disemak & dikemas kini daripada BUKU PENGURUSAN 2026-PNG_compressed.pdf merangkumi Pentadbiran, Kurikulum, Hal Ehwal Murid (m.s. 118 & 189–198) dan Kokurikulum (m.s. 146 & 189–198)."
   },
+  "suratLantikan": {
+    "kementerian": "KEMENTERIAN PENDIDIKAN",
+    "namaSekolah": "Sekolah Kebangsaan Ijok",
+    "alamatBaris1": "Batu 7 Ijok",
+    "alamatBaris2": "45600 Bestari Jaya",
+    "alamatBaris3": "Selangor Darul Ehsan",
+    "tel": "03-32791277",
+    "emel": "BBA3011@moe.edu.my",
+    "lamanWeb": "https://sites.google.com/moe-dl.edu.my/skijok/utama",
+    "rujukan": "SKI 100-1/9/1 (   )",
+    "tarikh": "4 JANUARI 2026",
+    "sesi": "SESI 2026",
+    "tempoh": "4 JANUARI 2026 – 4 DISEMBER 2026",
+    "jpn": "Jabatan Pendidikan Negeri Selangor",
+    "ppd": "Pejabat Pendidikan Daerah Kuala Selangor",
+    "namaRingkas": "SK Ijok",
+    "moto": [
+      "WAWASAN KEMAKMURAN BERSAMA 2030",
+      "BERKHIDMAT UNTUK NEGARA"
+    ],
+    "penandatangan": [
+      {
+        "id": "pkp",
+        "label": "PK Pentadbiran (b/p Guru Besar)",
+        "nama": "RUZAIDI BIN SIDEK",
+        "jawatan": "PENOLONG KANAN PENTADBIRAN",
+        "bp": "B/P GURU BESAR"
+      },
+      {
+        "id": "gb",
+        "label": "Guru Besar",
+        "nama": "ARBA'AHAZURA BT SUPA'AT",
+        "jawatan": "GURU BESAR",
+        "bp": ""
+      }
+    ],
+    "sk": [
+      "Fail Peribadi",
+      "Fail Pengurusan & Pentadbiran",
+      "Fail Unit Kurikulum/HEM/Kokurikulum/Sukan"
+    ]
+  },
   "tugasanUmum": [
     {
       "tajuk": "Pengurusan PdPc & Rekod Mengajar",
