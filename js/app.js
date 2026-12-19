@@ -17,7 +17,9 @@
     search: '',
     category: 'Semua',
     sort: 'default',
-    expandedCards: new Set()
+    expandedCards: new Set(),
+    activeLetterGuru: null,
+    cachedHeaderDataUri: null
   };
 
   // Elemen DOM
@@ -49,7 +51,17 @@
     mandatorySection: document.getElementById('mandatorySection'),
     btnToggleMandatory: document.getElementById('btnToggleMandatory'),
     mandatoryBody: document.getElementById('mandatoryBody'),
-    mandatoryGrid: document.getElementById('mandatoryGrid')
+    mandatoryGrid: document.getElementById('mandatoryGrid'),
+    letterModal: document.getElementById('letterModal'),
+    letterPaper: document.getElementById('letterPaper'),
+    letterSalutation: document.getElementById('letterSalutation'),
+    letterIc: document.getElementById('letterIc'),
+    letterRef: document.getElementById('letterRef'),
+    letterDate: document.getElementById('letterDate'),
+    letterSigner: document.getElementById('letterSigner'),
+    btnCloseLetter: document.getElementById('btnCloseLetter'),
+    btnDownloadDoc: document.getElementById('btnDownloadDoc'),
+    btnDownloadPdf: document.getElementById('btnDownloadPdf')
   };
 
   // Utiliti keselamatan & teks
@@ -400,6 +412,23 @@
           ${breakdownHtml || '<span class="cat-pill cat-pentadbiran">Tiada pecahan</span>'}
         </div>
 
+        <div class="card-action-strip no-print">
+          <button
+            type="button"
+            class="btn-letter"
+            data-letter-id="${escapeHtml(guru.id)}"
+            title="Pratonton dan muat turun surat lantikan rasmi ${escapeHtml(guru.nama)}"
+          >
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <line x1="12" y1="18" x2="12" y2="12"/>
+              <polyline points="9 15 12 18 15 15"/>
+            </svg>
+            <span>Muat Turun Surat Lantikan (PDF / Word)</span>
+          </button>
+        </div>
+
         <div class="card-body">
           ${groupsHtml}
           ${expandButtonHtml}
@@ -539,6 +568,421 @@
     }
   }
 
+  // =========================================================================
+  // Surat Lantikan Rasmi (Pratonton, PDF & Word .doc)
+  // =========================================================================
+
+  const LETTER_UNIT_TITLES = {
+    Pentadbiran: 'UNIT : PENGURUSAN & PENTADBIRAN',
+    Kurikulum: 'UNIT : KURIKULUM',
+    HEM: 'UNIT : HAL EHWAL MURID',
+    Kokurikulum: 'UNIT : KOKURIKULUM & SUKAN'
+  };
+
+  function getLetterConfig() {
+    const cfg = (state.data && state.data.suratLantikan) || {};
+    return {
+      kementerian: cfg.kementerian || 'KEMENTERIAN PENDIDIKAN',
+      namaSekolah: cfg.namaSekolah || 'Sekolah Kebangsaan Ijok',
+      alamatBaris1: cfg.alamatBaris1 || 'Batu 7 Ijok',
+      alamatBaris2: cfg.alamatBaris2 || '45600 Bestari Jaya',
+      alamatBaris3: cfg.alamatBaris3 || 'Selangor Darul Ehsan',
+      tel: cfg.tel || '03-32791277',
+      emel: cfg.emel || 'BBA3011@moe.edu.my',
+      lamanWeb: cfg.lamanWeb || 'https://sites.google.com/moe-dl.edu.my/skijok/utama',
+      rujukan: cfg.rujukan || 'SKI 100-1/9/1 (   )',
+      tarikh: cfg.tarikh || '4 JANUARI 2026',
+      sesi: cfg.sesi || 'SESI 2026',
+      tempoh: cfg.tempoh || '4 JANUARI 2026 – 4 DISEMBER 2026',
+      jpn: cfg.jpn || 'Jabatan Pendidikan Negeri Selangor',
+      ppd: cfg.ppd || 'Pejabat Pendidikan Daerah Kuala Selangor',
+      namaRingkas: cfg.namaRingkas || 'SK Ijok',
+      moto: Array.isArray(cfg.moto) && cfg.moto.length
+        ? cfg.moto
+        : ['WAWASAN KEMAKMURAN BERSAMA 2030', 'BERKHIDMAT UNTUK NEGARA'],
+      penandatangan: Array.isArray(cfg.penandatangan) && cfg.penandatangan.length
+        ? cfg.penandatangan
+        : [
+            {
+              id: 'pkp',
+              label: 'PK Pentadbiran (b/p Guru Besar)',
+              nama: 'RUZAIDI BIN SIDEK',
+              jawatan: 'PENOLONG KANAN PENTADBIRAN',
+              bp: 'B/P GURU BESAR'
+            }
+          ],
+      sk: Array.isArray(cfg.sk) && cfg.sk.length
+        ? cfg.sk
+        : ['Fail Peribadi', 'Fail Pengurusan & Pentadbiran', 'Fail Unit Kurikulum/HEM/Kokurikulum/Sukan']
+    };
+  }
+
+  function detectSalutation(nama) {
+    const s = ` ${String(nama || '').toLowerCase()} `;
+    if (/\s(pn\.|puan|binti|bt\.?|a\/p)\s/.test(s)) return 'Puan';
+    if (/\s(en\.|encik|bin|b\.|a\/l)\s/.test(s)) return 'Tuan';
+    return 'Tuan';
+  }
+
+  function cleanRecipientName(nama) {
+    return String(nama || '')
+      .replace(/^(Pn\.|En\.|Puan|Encik)\s+/i, '')
+      .trim()
+      .toUpperCase();
+  }
+
+  function formatLetterTaskLine(task) {
+    const peranan = String(task.peranan || '').trim();
+    const unit = String(task.unit || '').trim();
+    if (!peranan) return unit;
+    if (!unit) return peranan;
+    const pLower = peranan.toLowerCase();
+    const uLower = unit.toLowerCase();
+    if (uLower.startsWith(pLower)) return unit;
+    if (pLower === 'guru prasekolah' && uLower === 'prasekolah') return 'Guru Prasekolah';
+    if (pLower === 'penyelaras' && uLower.startsWith('pengurusan ')) return `${peranan} ${unit}`;
+    return `${peranan} ${unit}`;
+  }
+
+  function getGroupedLetterTasks(guru) {
+    const tasks = Array.isArray(guru.tugasan) ? guru.tugasan : [];
+    const grouped = {
+      Pentadbiran: [],
+      Kurikulum: [],
+      HEM: [],
+      Kokurikulum: []
+    };
+
+    tasks.forEach((task) => {
+      const cat = grouped[task.kategori] ? task.kategori : 'Pentadbiran';
+      grouped[cat].push(formatLetterTaskLine(task));
+    });
+
+    // Tambah Guru Kelas / Guru Damping di bahagian Kurikulum seperti amalan surat sekolah
+    if (guru.kelas) {
+      const kelasLower = guru.kelas.toLowerCase();
+      const alreadyExists = grouped.Kurikulum.some((line) => line.toLowerCase().includes(kelasLower));
+      if (!alreadyExists) {
+        grouped.Kurikulum.push(guru.kelas);
+      }
+    }
+
+    return grouped;
+  }
+
+  function getActiveLetterOptions() {
+    const cfg = getLetterConfig();
+    const signerId = dom.letterSigner.value;
+    const signer = cfg.penandatangan.find((s) => s.id === signerId) || cfg.penandatangan[0];
+    return {
+      cfg,
+      salutation: dom.letterSalutation.value || 'Tuan',
+      ic: dom.letterIc.value.trim(),
+      rujukan: dom.letterRef.value.trim() || cfg.rujukan,
+      tarikh: dom.letterDate.value.trim() || cfg.tarikh,
+      signer
+    };
+  }
+
+  function renderLetterPreview() {
+    const guru = state.activeLetterGuru;
+    if (!guru) return;
+
+    const opts = getActiveLetterOptions();
+    const { cfg, salutation, ic, rujukan, tarikh, signer } = opts;
+    const grouped = getGroupedLetterTasks(guru);
+    const recipientName = cleanRecipientName(guru.nama);
+    const salLower = salutation.toLowerCase();
+
+    const unitsHtml = CATEGORIES.filter((cat) => grouped[cat].length > 0)
+      .map((cat) => {
+        const items = grouped[cat].map((line) => `<li>${escapeHtml(line)}</li>`).join('');
+        return `
+          <div class="letter-unit-section">
+            <h3 class="letter-unit-heading">${escapeHtml(LETTER_UNIT_TITLES[cat])}</h3>
+            <ol class="letter-unit-list">${items}</ol>
+          </div>
+        `;
+      })
+      .join('');
+
+    const mottosHtml = cfg.moto
+      .map((m) => `<p>&ldquo;${escapeHtml(m)}&rdquo;</p>`)
+      .join('');
+
+    const skHtml = cfg.sk.map((s) => `<li>${escapeHtml(s)}</li>`).join('');
+
+    dom.letterPaper.innerHTML = `
+      <div class="letter-head">
+        <img
+          src="assets/header-surat.png"
+          alt="${escapeHtml(cfg.kementerian)} — ${escapeHtml(cfg.namaSekolah)}"
+          class="letter-head-banner-img"
+        >
+      </div>
+
+      <div class="letter-ref-block">
+        <table class="letter-ref-table">
+          <tr><td class="lr-label">Ruj Kami</td><td>: ${escapeHtml(rujukan)}</td></tr>
+          <tr><td class="lr-label">Tarikh</td><td>: ${escapeHtml(tarikh)}</td></tr>
+        </table>
+      </div>
+
+      <div class="letter-recipient">
+        <div class="lr-kepada">Kepada :</div>
+        <div class="lr-name">${escapeHtml(recipientName)}</div>
+        ${ic ? `<div class="lr-ic">${escapeHtml(ic)}</div>` : ''}
+      </div>
+
+      <p class="letter-salutation">${escapeHtml(salutation)},</p>
+
+      <h2 class="letter-title">PELANTIKAN SEBAGAI JAWATANKUASA/GURU PENASIHAT PERINGKAT SEKOLAH ${escapeHtml(cfg.sesi)}</h2>
+
+      <p class="letter-para">
+        Berhubung perkara di atas, dimaklumkan bahawa dengan kuasa yang diberikan kepada saya oleh Seksyen 130 Akta Pendidikan 1996 seperti termaktub dalam Peraturan (4) Warta Kerajaan bertarikh 21 Mei 1998 P.U.(A) 196, bahawa tuan/puan telah dilantik sebagai Jawatankuasa/Guru Penasihat seperti dalam senarai berkuatkuasa mulai <strong><u>${escapeHtml(cfg.tempoh)}.</u></strong>
+      </p>
+
+      <div class="letter-para-num">
+        <span class="lp-num">2.</span>
+        <span>Bersama - sama ini disertakan senarai tugas dan tanggungjawab yang perlu dilaksanakan oleh tuan/puan.</span>
+      </div>
+
+      <div class="letter-units">${unitsHtml}</div>
+
+      <p class="letter-para">
+        serta melaksanakan tugas-tugas lain yang diarahkan dari semasa ke semasa oleh Kementerian Pendidikan Malaysia, ${escapeHtml(cfg.jpn)}, ${escapeHtml(cfg.ppd)} dan ${escapeHtml(cfg.namaRingkas)}.
+      </p>
+
+      <div class="letter-para-num">
+        <span class="lp-num">3.</span>
+        <span>Semoga dengan pelantikan ini ${escapeHtml(salLower)} dapat menjalankan tanggungjawab untuk meningkatkan prestasi perkhidmatan pendidikan.</span>
+      </div>
+
+      <div class="letter-closing">
+        <p class="letter-para">Sekian, terima kasih.</p>
+        <div class="letter-mottos">${mottosHtml}</div>
+        <p class="letter-para">Saya yang menjalankan amanah,</p>
+        <div class="letter-sign-space"></div>
+        <div class="letter-sign-block">
+          <div class="ls-name">(${escapeHtml(signer.nama)})</div>
+          <div class="ls-detail">${escapeHtml(signer.jawatan)}</div>
+          ${signer.bp ? `<div class="ls-detail">${escapeHtml(signer.bp)}</div>` : ''}
+          <div class="ls-detail">${escapeHtml(cfg.namaRingkas)}</div>
+          <div class="ls-detail">${escapeHtml(cfg.alamatBaris1)}</div>
+          <div class="ls-detail">${escapeHtml(cfg.alamatBaris2)}</div>
+          <div class="ls-detail">${escapeHtml(cfg.alamatBaris3)}</div>
+        </div>
+      </div>
+
+      <div class="letter-sk">
+        <span>s.k.</span>
+        <ol class="letter-sk-list">${skHtml}</ol>
+      </div>
+    `;
+  }
+
+  function populateSignerOptions() {
+    const cfg = getLetterConfig();
+    dom.letterSigner.innerHTML = cfg.penandatangan
+      .map((s) => `<option value="${escapeHtml(s.id)}">${escapeHtml(s.label)}</option>`)
+      .join('');
+  }
+
+  function openLetterModal(guruId) {
+    if (!state.data) return;
+    const guru = state.data.guru.find((g) => g.id === guruId);
+    if (!guru) return;
+
+    const cfg = getLetterConfig();
+    state.activeLetterGuru = guru;
+    populateSignerOptions();
+    dom.letterSalutation.value = detectSalutation(guru.nama);
+    dom.letterIc.value = '';
+    dom.letterRef.value = cfg.rujukan;
+    dom.letterDate.value = cfg.tarikh;
+
+    renderLetterPreview();
+    dom.letterModal.hidden = false;
+    document.body.classList.add('modal-open');
+    dom.btnCloseLetter.focus();
+  }
+
+  function closeLetterModal() {
+    dom.letterModal.hidden = true;
+    document.body.classList.remove('modal-open');
+    state.activeLetterGuru = null;
+  }
+
+  function slugifyFileName(text) {
+    return String(text || 'Guru')
+      .replace(/^(Pn\.|En\.|Puan|Encik)\s+/i, '')
+      .replace(/[^a-zA-Z0-9]+/g, '_')
+      .replace(/^_+|_+$/g, '')
+      .slice(0, 60) || 'Guru';
+  }
+
+  async function loadImageAsDataUri(url) {
+    try {
+      const res = await fetch(url);
+      if (!res.ok) return null;
+      const blob = await res.blob();
+      return await new Promise((resolve) => {
+        const reader = new FileReader();
+        reader.onloadend = () => resolve(reader.result);
+        reader.onerror = () => resolve(null);
+        reader.readAsDataURL(blob);
+      });
+    } catch {
+      return null;
+    }
+  }
+
+  async function downloadLetterDoc() {
+    const guru = state.activeLetterGuru;
+    if (!guru) return;
+
+    if (state.cachedHeaderDataUri === null) {
+      state.cachedHeaderDataUri = (await loadImageAsDataUri('assets/header-surat.png')) || '';
+    }
+
+    const { cfg, salutation, ic, rujukan, tarikh, signer } = getActiveLetterOptions();
+    const grouped = getGroupedLetterTasks(guru);
+    const recipientName = cleanRecipientName(guru.nama);
+    const salLower = salutation.toLowerCase();
+
+    const headerDocHtml = state.cachedHeaderDataUri
+      ? `<div style="border-bottom:2.2pt solid #000000;padding-bottom:4pt;margin-bottom:12pt;"><img src="${state.cachedHeaderDataUri}" alt="${escapeHtml(cfg.kementerian)} - ${escapeHtml(cfg.namaSekolah)}" style="width:100%;height:auto;display:block;"></div>`
+      : `<div style="border-bottom:2.2pt solid #000000;padding-bottom:6pt;margin-bottom:12pt;font-family:'Times New Roman',serif;">
+          <div style="font-weight:bold;font-size:10.5pt;">${escapeHtml(cfg.kementerian)}</div>
+          <div style="font-weight:bold;font-size:10.5pt;">${escapeHtml(cfg.namaSekolah)}</div>
+          <div>${escapeHtml(cfg.alamatBaris1)}, ${escapeHtml(cfg.alamatBaris2)}, ${escapeHtml(cfg.alamatBaris3)}</div>
+        </div>`;
+
+    const unitsDocHtml = CATEGORIES.filter((cat) => grouped[cat].length > 0)
+      .map((cat) => {
+        const items = grouped[cat]
+          .map((line) => `<li style="margin-bottom:2pt;">${escapeHtml(line)}</li>`)
+          .join('');
+        return `
+          <p style="margin:10pt 0 4pt 18pt;font-weight:bold;font-size:10pt;">${escapeHtml(LETTER_UNIT_TITLES[cat])}</p>
+          <ol style="margin:0 0 8pt 36pt;padding:0;font-size:10pt;">${items}</ol>
+        `;
+      })
+      .join('');
+
+    const mottosDocHtml = cfg.moto
+      .map((m) => `<p style="margin:0 0 4pt 0;font-weight:bold;font-size:10.5pt;">&ldquo;${escapeHtml(m)}&rdquo;</p>`)
+      .join('');
+
+    const skDocHtml = cfg.sk
+      .map((s, idx) => `<p style="margin:0 0 1pt 0;">${idx + 1}. ${escapeHtml(s)}</p>`)
+      .join('');
+
+    const docHtml = `<!DOCTYPE html>
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+      xmlns:w="urn:schemas-microsoft-com:office:word"
+      xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+  <meta charset="utf-8">
+  <title>Surat Lantikan ${escapeHtml(recipientName)}</title>
+  <!--[if gte mso 9]><xml><w:WordDocument><w:View>Print</w:View><w:Zoom>100</w:Zoom></w:WordDocument></xml><![endif]-->
+  <style>
+    @page { size: A4 portrait; margin: 18mm 20mm 18mm 20mm; }
+    body { font-family: Arial, Tahoma, sans-serif; font-size: 10.5pt; line-height: 1.42; color: #000000; }
+    table { border-collapse: collapse; }
+  </style>
+</head>
+<body>
+  ${headerDocHtml}
+
+  <table style="width:100%;margin-bottom:14pt;font-size:10pt;">
+    <tr>
+      <td style="width:58%;"></td>
+      <td style="width:16%;">Ruj Kami</td>
+      <td style="width:26%;">: ${escapeHtml(rujukan)}</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>Tarikh</td>
+      <td>: ${escapeHtml(tarikh)}</td>
+    </tr>
+  </table>
+
+  <p style="margin:0 0 12pt 0;">Kepada :</p>
+  <p style="margin:0 0 2pt 0;font-weight:bold;">${escapeHtml(recipientName)}</p>
+  ${ic ? `<p style="margin:0 0 12pt 0;font-weight:bold;">${escapeHtml(ic)}</p>` : '<p style="margin:0 0 12pt 0;"></p>'}
+
+  <p style="margin:0 0 10pt 0;">${escapeHtml(salutation)},</p>
+
+  <p style="margin:0 0 10pt 0;font-weight:bold;font-size:10.2pt;">PELANTIKAN SEBAGAI JAWATANKUASA/GURU PENASIHAT PERINGKAT SEKOLAH ${escapeHtml(cfg.sesi)}</p>
+
+  <p style="margin:0 0 10pt 0;text-align:justify;">
+    Berhubung perkara di atas, dimaklumkan bahawa dengan kuasa yang diberikan kepada saya oleh Seksyen 130 Akta Pendidikan 1996 seperti termaktub dalam Peraturan (4) Warta Kerajaan bertarikh 21 Mei 1998 P.U.(A) 196, bahawa tuan/puan telah dilantik sebagai Jawatankuasa/Guru Penasihat seperti dalam senarai berkuatkuasa mulai <b><u>${escapeHtml(cfg.tempoh)}.</u></b>
+  </p>
+
+  <p style="margin:0 0 8pt 0;text-align:justify;">2. &nbsp;&nbsp;Bersama - sama ini disertakan senarai tugas dan tanggungjawab yang perlu dilaksanakan oleh tuan/puan.</p>
+
+  ${unitsDocHtml}
+
+  <p style="margin:10pt 0 10pt 0;text-align:justify;">
+    serta melaksanakan tugas-tugas lain yang diarahkan dari semasa ke semasa oleh Kementerian Pendidikan Malaysia, ${escapeHtml(cfg.jpn)}, ${escapeHtml(cfg.ppd)} dan ${escapeHtml(cfg.namaRingkas)}.
+  </p>
+
+  <p style="margin:0 0 12pt 0;text-align:justify;">3. &nbsp;&nbsp;Semoga dengan pelantikan ini ${escapeHtml(salLower)} dapat menjalankan tanggungjawab untuk meningkatkan prestasi perkhidmatan pendidikan.</p>
+
+  <p style="margin:0 0 12pt 0;">Sekian, terima kasih.</p>
+
+  <div style="margin:0 0 14pt 0;">${mottosDocHtml}</div>
+
+  <p style="margin:0 0 42pt 0;">Saya yang menjalankan amanah,</p>
+
+  <p style="margin:0;font-weight:bold;font-size:10.2pt;">(${escapeHtml(signer.nama)})</p>
+  <p style="margin:0;font-size:9pt;">${escapeHtml(signer.jawatan)}</p>
+  ${signer.bp ? `<p style="margin:0;font-size:9pt;">${escapeHtml(signer.bp)}</p>` : ''}
+  <p style="margin:0;font-size:9pt;">${escapeHtml(cfg.namaRingkas.toUpperCase())}</p>
+  <p style="margin:0;font-size:9pt;">${escapeHtml(cfg.alamatBaris1.toUpperCase())}</p>
+  <p style="margin:0;font-size:9pt;">${escapeHtml(cfg.alamatBaris2.toUpperCase())}</p>
+  <p style="margin:0;font-size:9pt;">${escapeHtml(cfg.alamatBaris3.toUpperCase())}</p>
+
+  <table style="margin-top:20pt;font-size:9.5pt;">
+    <tr>
+      <td style="vertical-align:top;padding-right:16pt;">s.k.</td>
+      <td>${skDocHtml}</td>
+    </tr>
+  </table>
+</body>
+</html>`;
+
+    const blob = new Blob(['\ufeff', docHtml], { type: 'application/msword;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = `Surat_Lantikan_${slugifyFileName(guru.nama)}_2026.doc`;
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
+  function printLetterPdf() {
+    const guru = state.activeLetterGuru;
+    if (!guru) return;
+
+    const originalTitle = document.title;
+    document.title = `Surat_Lantikan_${slugifyFileName(guru.nama)}_2026`;
+    document.body.classList.add('printing-letter');
+
+    const cleanup = () => {
+      document.body.classList.remove('printing-letter');
+      document.title = originalTitle;
+      window.removeEventListener('afterprint', cleanup);
+    };
+
+    window.addEventListener('afterprint', cleanup);
+    window.print();
+    setTimeout(cleanup, 1500);
+  }
+
   // Pendaftaran event
   function bindEvents() {
     dom.searchInput.addEventListener('input', (event) => {
@@ -569,6 +1013,12 @@
     });
 
     dom.teacherGrid.addEventListener('click', (event) => {
+      const letterBtn = event.target.closest('.btn-letter');
+      if (letterBtn && letterBtn.dataset.letterId) {
+        openLetterModal(letterBtn.dataset.letterId);
+        return;
+      }
+
       const btn = event.target.closest('.btn-expand-tasks');
       if (!btn) return;
       const id = btn.dataset.toggleId;
@@ -580,6 +1030,23 @@
       }
       render();
     });
+
+    // Event Modal Surat Lantikan
+    dom.btnCloseLetter.addEventListener('click', closeLetterModal);
+    dom.letterModal.addEventListener('click', (event) => {
+      if (event.target === dom.letterModal) closeLetterModal();
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && !dom.letterModal.hidden) {
+        closeLetterModal();
+      }
+    });
+    [dom.letterSalutation, dom.letterIc, dom.letterRef, dom.letterDate, dom.letterSigner].forEach((el) => {
+      el.addEventListener('input', renderLetterPreview);
+      el.addEventListener('change', renderLetterPreview);
+    });
+    dom.btnDownloadDoc.addEventListener('click', downloadLetterDoc);
+    dom.btnDownloadPdf.addEventListener('click', printLetterPdf);
 
     dom.btnResetFilters.addEventListener('click', resetFilters);
     dom.btnRetryFetch.addEventListener('click', loadData);
