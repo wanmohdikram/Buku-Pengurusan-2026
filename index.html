@@ -241,6 +241,77 @@
     </section>
   </main>
 
+  <!-- Modal Pratonton & Muat Turun Surat Lantikan Rasmi -->
+  <div id="letterModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="letterModalTitle" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header no-print">
+        <div>
+          <h2 id="letterModalTitle" class="modal-title">Surat Lantikan Rasmi</h2>
+          <p class="modal-subtitle">Pratonton format rasmi Sesi 2026 &mdash; sedia dimuat turun sebagai PDF atau Word (.doc)</p>
+        </div>
+        <button type="button" id="btnCloseLetter" class="modal-close-btn" aria-label="Tutup pratonton surat">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-controls no-print">
+        <div class="letter-field">
+          <label for="letterSalutation">Panggilan</label>
+          <select id="letterSalutation">
+            <option value="Tuan">Tuan</option>
+            <option value="Puan">Puan</option>
+          </select>
+        </div>
+        <div class="letter-field">
+          <label for="letterIc">No. KP (pilihan)</label>
+          <input type="text" id="letterIc" placeholder="Contoh: 871127035205" autocomplete="off" maxlength="20">
+        </div>
+        <div class="letter-field">
+          <label for="letterRef">Ruj. Kami</label>
+          <input type="text" id="letterRef" autocomplete="off">
+        </div>
+        <div class="letter-field">
+          <label for="letterDate">Tarikh Surat</label>
+          <input type="text" id="letterDate" autocomplete="off">
+        </div>
+        <div class="letter-field letter-field-wide">
+          <label for="letterSigner">Penandatangan</label>
+          <select id="letterSigner"></select>
+        </div>
+      </div>
+
+      <div class="modal-preview-scroll">
+        <article id="letterPaper" class="letter-paper" aria-label="Kandungan surat lantikan rasmi"></article>
+      </div>
+
+      <div class="modal-footer no-print">
+        <span class="modal-note">No. KP hanya digunakan pada cetakan/muat turun dan tidak disimpan.</span>
+        <div class="modal-footer-actions">
+          <button type="button" id="btnDownloadDoc" class="btn btn-outline">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <line x1="12" y1="18" x2="12" y2="12"/>
+              <polyline points="9 15 12 18 15 15"/>
+            </svg>
+            <span>Muat Turun Word (.doc)</span>
+          </button>
+          <button type="button" id="btnDownloadPdf" class="btn btn-royal">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 9V2h12v7"/>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+              <rect x="6" y="14" width="12" height="8" rx="1"/>
+            </svg>
+            <span>Simpan PDF / Cetak</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- Kaki Halaman -->
   <footer class="site-footer">
     <div class="container footer-inner">
